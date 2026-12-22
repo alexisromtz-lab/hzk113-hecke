@@ -1,0 +1,10 @@
+$ python3 -B gen_frontera_v3_1.py
+escrito RECIBO_FRONTERA_v3.1.json
+primos=32 horizonte=1000000 sin_huecos=True
+$ python3 -B hecke_m_frontera.py --self-test
+TODO OK: self-test hecke_m_frontera
+$ python3 -B hecke_m_frontera.py --verificar
+rango-torsion: rango=1 torsion=2 descenso 2-isogenia — OK
+componentes reales: ventana = componente identidad — OK
+cribado modular: 32 primos, horizonte n<=1000000 pares — OK
+TODO OK: RECIBO_FRONTERA_v3.1.json
