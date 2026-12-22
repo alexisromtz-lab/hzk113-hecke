@@ -1,0 +1,75 @@
+PASO 13 HZK_113 — cierre quirurgico
+==============================================================================
+SECCION A — paridad de g y filtro refinado de sum0
+==============================================================================
+g(Y) = Y**4 - 23*Y**2 + 107 = f(Y^2), f(u) = u**2 - 23*u + 107
+f(20) = 47
+N_4 = Res(g,Y^2-20) = 2209 = f(20)^2 = 2209
+=> para cualquier g par, N = f(20)^2 es forzoso; no es sum0.
+
+filtro refinado sobre todos los factores de grado 6/8:
+  deg 8 N=4096 g_par=False Gal(g)=24 twist=-1 -> S_d x C2 (c=-1) | ['sweep_6_3->2']
+  deg 8 N=2209 g_par=True Gal(g)=8 twist=None -> paridad (excluido) | ['sweep_2_2->4']
+  deg 8 N=4096 g_par=False Gal(g)=24 twist=-3 -> S_d x C2 (c=-3) | ['sweep_21_2->1']
+
+resumen: {'S_d x C2 (c=-1)': 1, 'paridad (excluido)': 1, 'S_d x C2 (c=-3)': 1}
+sum0 verdaderos: 0. El unico N cuadrado con g par es el artefacto
+de paridad; los otros dos son S4 x C2 con twist racional.
+
+==============================================================================
+SECCION B — H_TWIST_2POT y contraejemplos de 2-potencia
+==============================================================================
+caso                                          d       N            fact(N)    c    grupo
+sextica S3xC2 (sweep_23_2->3)                 3    -256             {2: 8}   -1   <1>/12
+octica S4xC2 (sweep_6_3->2)                   4    4096            {2: 12}   -1   <1>/48
+octica S4xC2 (sweep_21_2->1)                  4    4096            {2: 12}   -3   <1>/48
+sextica generica (a_encadenadas)              3    -256             {2: 8} None  full/48
+sextica generica (c_ciclo)                    3   -1024            {2: 10} None  full/48
+octica generica N=720 (sweep_1_4->1)          4     720 {2: 4, 3: 2, 5: 1} None full/384
+octica generica N=2000 (sweep_8_4->3)         4    2000       {2: 4, 5: 3} None full/384
+
+lectura:
+  - Los 3 S_d x C2 tienen N = +-2^(4d-4) y c en {-1,-3}.
+  - a_encadenadas (N=-256) y c_ciclo (N=-1024) son W(C3) completas:
+    la 2-potencia NO es suficiente; el perfil/la clase constante manda.
+  - Las octicas N=720 y N=2000 son W(C4) completas (9 tipos):
+    contienen 3 y 5, pero no son S4 x C2, asi que no refutan la
+    hipotesis en su forma de una sola direccion.
+  - H_TWIST_2POT sobrevive: 3/3 S_d x C2 con N 2-potencia y c=-1,-3.
+    El exponente exacto 4d-4 es empirico; el falsador sigue siendo
+    un S_d x C2 con N divisible por p>=7 o c fuera de {-1,-3}.
+
+==============================================================================
+SECCION C — C4 de Pell a nivel P1
+==============================================================================
+       (a,c)  delta   [d]        N   [N]  Gal  P1
+   (-15, 49)     29    29      261    29    4  [25, -75, 59, -15, 1]
+  (-30, 184)    164    41    23616    41    4  [25, -150, 194, -30, 1]
+      (5, 5)      5     5      125     5    4  [25, 25, 15, 5, 1]
+     (-5, 5)      5     5      125     5    4  [25, -25, 15, -5, 1]
+
+los cuatro cumplen [N]=[delta]!=1 y Gal=C4 (orden 4).
+
+presencia en corpus/barrido:
+  P1=[25, -75, 59, -15, 1]: NO
+  P1=[25, -150, 194, -30, 1]: NO
+  P1=[25, 25, 15, 5, 1]: NO
+  P1=[25, -25, 15, -5, 1]: NO
+=> son C4 exactos a nivel P1, pero aun no realizados como curva lisa
+   del arbol base. La realizacion (ajustar c33 y reconstruir) queda
+   como unica pieza abierta del C4.
+
+==============================================================================
+SECCION D — resumen del Paso 13
+==============================================================================
+1. N=f(20)^2 para g par: confirmado; el 2209 no era sum0.
+2. Filtro sum0 refinado: Gal(g)=S_d, g no par, N cuadrado, sin split.
+   0 candidatos en el corpus; el falsador sigue abierto.
+3. H_TWIST_2POT: 3/3 S_d x C2 con N=+-2^(4d-4) y c=-1,-3;
+   la 2-potencia no es suficiente (a_encadenadas, c_ciclo).
+4. C4 de Pell: (-15,49),(-30,184),(+-5,5) son C4 exactos a nivel P1;
+   falta la realizacion como curva lisa.
+5. Correccion: a_encadenadas es W(C3) completa, no S3 x C2;
+   la sextica excepcional es sweep_23_2->3.
+
+PASO 13 COMPLETO.

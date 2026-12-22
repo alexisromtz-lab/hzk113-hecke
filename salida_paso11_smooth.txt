@@ -1,0 +1,4 @@
+registros: 42 | lisos: 35 | no lisos: 7
+patrones lisos: {(2, 8): 31, (2, 2, 6): 3, (2, 2, 2, 4): 1}
+patrones no lisos: {(10,): 6, (2, 8): 1}
+escrito sweep_paso11_smooth.jsonl

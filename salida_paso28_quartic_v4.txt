@@ -1,0 +1,14 @@
+f = x**4 - 4*x**2 + 1  disc = 2304
+raices verificadas; f(4*ell) y firmas:
+  ell=1 Q=      193 Qsq=False ru=2 rv=4 rd=4 M=[None, None, None, None] |Gal(g_d)|=4*2^4=64 |Gal(P16)|=4*2^6=256
+       gd degs=[8]  P16 degs=[16]
+  ell=2 Q=     3841 Qsq=False ru=2 rv=4 rd=4 M=[None, None, None, None] |Gal(g_d)|=4*2^4=64 |Gal(P16)|=4*2^6=256
+       gd degs=[8]  P16 degs=[16]
+  ell=3 Q=    20161 Qsq=False ru=2 rv=4 rd=4 M=[None, None, None, None] |Gal(g_d)|=4*2^4=64 |Gal(P16)|=4*2^6=256
+       gd degs=[8]  P16 degs=[16]
+  ell=4 Q=    64513 Qsq=False ru=2 rv=4 rd=4 M=[None, None, None, None] |Gal(g_d)|=4*2^4=64 |Gal(P16)|=4*2^6=256
+       gd degs=[8]  P16 degs=[16]
+  ell=5 Q=   158401 Qsq=False ru=2 rv=4 rd=4 M=[None, None, None, None] |Gal(g_d)|=4*2^4=64 |Gal(P16)|=4*2^6=256
+       gd degs=[8]  P16 degs=[16]
+  ell=6 Q=   329473 Qsq=False ru=2 rv=4 rd=4 M=[None, None, None, None] |Gal(g_d)|=4*2^4=64 |Gal(P16)|=4*2^6=256
+       gd degs=[8]  P16 degs=[16]

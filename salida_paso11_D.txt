@@ -1,0 +1,51 @@
+==============================================================================
+SECCION D — complejo de incidencia extendido
+==============================================================================
+
+==============================================================================
+Base Paso 10 (13 miembros)
+==============================================================================
+miembros: 13 | factores: 18 | rango: 10
+nulidad por filas (relaciones entre miembros): 3
+nulidad por columnas (relaciones entre factores): 8
+componentes conexas: 4
+  C1: 8 miembros, 13 factores -> ['A', 'C', 'U', 'V', 'a_disjuntas', 'a_encadenadas', 'd_1cruzado', 'falsadorB_v2']
+  C2: 1 miembros, 2 factores -> ['c_ciclo']
+  C3: 3 miembros, 2 factores -> ['B', 'b_arbol', 'base']
+  C4: 1 miembros, 1 factores -> ['paso5_final']
+factores compartidos por >=2 miembros:
+  deg 2: (1, -2, 5) -> ['a_disjuntas', 'a_encadenadas']
+  deg 2: (1, 0, 5) -> ['U', 'V', 'd_1cruzado', 'falsadorB_v2']
+  deg 2: (1, 1, 5) -> ['B', 'b_arbol', 'base']
+  deg 2: (1, 2, 5) -> ['A', 'C', 'd_1cruzado', 'falsadorB_v2']
+  deg 2: (1, 4, 5) -> ['a_encadenadas', 'd_1cruzado']
+  deg 4: (1, -2, 5, -10, 25) -> ['U', 'V']
+  deg 4: (1, 0, 2, 0, 25) -> ['U', 'V', 'd_1cruzado']
+  deg 8: (1, -3, 8, -21, 58, -105, 200, -375, 625) -> ['B', 'b_arbol', 'base']
+
+P1 nuevos anadidos: 26
+
+==============================================================================
+Extension con P1 nuevos del barrido
+==============================================================================
+miembros: 39 | factores: 46 | rango: 36
+nulidad por filas (relaciones entre miembros): 3
+nulidad por columnas (relaciones entre factores): 10
+componentes conexas: 5
+  C1: 1 miembros, 2 factores -> ['c_ciclo']
+  C2: 34 miembros, 38 factores -> ['A', 'B', 'C', 'U', 'V', 'a_disjuntas', 'a_encadenadas', 'b_arbol', 'base', 'd_1cruzado', 'falsadorB_v2', 'sweep_0', 'sweep_1', 'sweep_10', 'sweep_11', 'sweep_13', 'sweep_14', 'sweep_15', 'sweep_16', 'sweep_17', 'sweep_18', 'sweep_19', 'sweep_2', 'sweep_20', 'sweep_21', 'sweep_22', 'sweep_23', 'sweep_24', 'sweep_25', 'sweep_26', 'sweep_3', 'sweep_5', 'sweep_6', 'sweep_7']
+  C3: 1 miembros, 2 factores -> ['sweep_12']
+  C4: 2 miembros, 3 factores -> ['sweep_4', 'sweep_9']
+  C5: 1 miembros, 1 factores -> ['paso5_final']
+factores compartidos por >=2 miembros:
+  deg 2: (1, -3, 5) -> ['sweep_4', 'sweep_9']
+  deg 2: (1, -2, 5) -> ['a_disjuntas', 'a_encadenadas', 'sweep_14', 'sweep_2', 'sweep_5', 'sweep_7']
+  deg 2: (1, 0, 5) -> ['U', 'V', 'd_1cruzado', 'falsadorB_v2', 'sweep_14', 'sweep_16', 'sweep_21']
+  deg 2: (1, 1, 5) -> ['B', 'b_arbol', 'base', 'sweep_0', 'sweep_1', 'sweep_20', 'sweep_24', 'sweep_26']
+  deg 2: (1, 2, 5) -> ['A', 'C', 'd_1cruzado', 'falsadorB_v2', 'sweep_15', 'sweep_23', 'sweep_25', 'sweep_26']
+  deg 2: (1, 3, 5) -> ['sweep_10', 'sweep_11', 'sweep_13', 'sweep_17', 'sweep_18', 'sweep_24', 'sweep_3', 'sweep_6']
+  deg 2: (1, 4, 5) -> ['a_encadenadas', 'd_1cruzado', 'sweep_19', 'sweep_20', 'sweep_22', 'sweep_26']
+  deg 4: (1, -2, 5, -10, 25) -> ['U', 'V']
+  deg 4: (1, 0, 2, 0, 25) -> ['U', 'V', 'd_1cruzado']
+  deg 8: (1, -5, 19, -54, 138, -270, 475, -625, 625) -> ['sweep_0', 'sweep_6']
+  deg 8: (1, -3, 8, -21, 58, -105, 200, -375, 625) -> ['B', 'b_arbol', 'base']

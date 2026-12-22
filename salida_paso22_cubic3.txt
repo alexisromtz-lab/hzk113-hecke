@@ -1,0 +1,2 @@
+== barrido de cubicos mas simples y ell ==
+casos rv=0: 0

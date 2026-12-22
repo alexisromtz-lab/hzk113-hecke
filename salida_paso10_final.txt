@@ -1,0 +1,148 @@
+PASO 10 HZK_113: ley de dos caracteres, estrato C4 y complejo de incidencia
+
+==============================================================================
+SECCION 1 — ley de dos caracteres en los 5 cuarticos de la familia
+==============================================================================
+P(T)=T^4+aT^3+(c+10)T^2+5aT+25;  delta=a^2-4c;  N=(c+20)^2-20a^2
+disc(P)=25*N*delta^2;  [.] = clase en Q*/Q*^2 con signo
+
+Q1 = [1, 0, 4, 0, 25]   (a_disjuntas; bloque 4)
+  a=  0 c= -6  delta=  24 [delta]=   6  N=  196 [N]=   1
+  disc(P)=2822400 = 25*N*delta^2  (2^8 * 3^2 * 5^2 * 7^2)
+  prediccion: V4  ([N]=1 (N cuadrado))
+  mod q<=100: 0/21 irreducibles | {'2^2': 18, '1^4': 3} | firma OK=True
+
+Q2 = [1, -4, 12, -20, 25]   (a_disjuntas; bloque 4)
+  a= -4 c=  2  delta=   8 [delta]=   2  N=  164 [N]=  41
+  disc(P)=262400 = 25*N*delta^2  (2^8 * 5^2 * 41)
+  prediccion: D4  ([N] != [delta])
+  mod q<=100: 7/22 irreducibles | {'4': 7, '1^2*2': 7, '1^4': 3, '2^2': 5} | firma OK=True
+
+Q3 = [1, 0, 2, 0, 25]   (d_1_cruzado y U/V; bloque 4)
+  a=  0 c= -8  delta=  32 [delta]=   2  N=  144 [N]=   1
+  disc(P)=3686400 = 25*N*delta^2  (2^14 * 3^2 * 5^2)
+  prediccion: V4  ([N]=1 (N cuadrado))
+  mod q<=100: 0/22 irreducibles | {'1^4': 5, '2^2': 17} | firma OK=True
+
+Q4 = [1, -1, 0, -5, 25]   (c_ciclo+arista; bloque 4)
+  a= -1 c=-10  delta=  41 [delta]=  41  N=   80 [N]=   5
+  disc(P)=3362000 = 25*N*delta^2  (2^4 * 5^3 * 41^2)
+  prediccion: D4  ([N] != [delta])
+  mod q<=100: 8/22 irreducibles | {'4': 8, '2^2': 8, '1^2*2': 5, '1^4': 1} | firma OK=True
+
+Q5 = [1, -2, 5, -10, 25]   (U/V; sumando 4 dentro del bloque 8)
+  a= -2 c= -5  delta=  24 [delta]=   6  N=  145 [N]= 145
+  disc(P)=2088000 = 25*N*delta^2  (2^6 * 3^2 * 5^3 * 29)
+  prediccion: D4  ([N] != [delta])
+  mod q<=100: 9/21 irreducibles | {'4': 9, '2^2': 4, '1^2*2': 4, '1^4': 4} | firma OK=True
+
+Lectura:
+- [N] es exactamente el campo cuadratico que el Paso 9 leyo como
+  'discriminante y resolvente comparten campo': Q(sqrt(N)).
+- Q1 y Q5 comparten delta=24 (campo Q(sqrt(6))) pero difieren en [N]:
+  [N]=1 para Q1 (V4) y [N]=145 para Q5 (D4). El campo del discriminante
+  no decide el tipo; el segundo caracter N si.
+- a=0 => N=(c+20)^2 es un cuadrado => V4. La implicacion 'c1=0 => V4'
+  es correcta, pero su reciproca no: V4 tambien ocurre con a!=0.
+
+==============================================================================
+SECCION 2 — estrato C4: [N]=[delta]!=1, N>0, delta>0
+==============================================================================
+Prediccion: cuarticos con [N]=[delta]!=1 tienen Gal=C4.
+Firma local esperada: aparece el ciclo 4; NO aparece 1^2*2.
+(V4 no tiene 4; D4 tiene 4 y 1^2*2.)
+
+a= -5 c=  5  P=[1, -5, 15, -25, 25]
+  delta=5 [delta]=5  N=125 [N]=5  irreducible: mod 2
+  prediccion C4 | mod q<=200: 25/45 irr | {'4': 25, '1^4': 10, '2^2': 10} | firma C4 OK=True
+
+a=  5 c=  5  P=[1, 5, 15, 25, 25]
+  delta=5 [delta]=5  N=125 [N]=5  irreducible: mod 2
+  prediccion C4 | mod q<=200: 25/45 irr | {'4': 25, '1^4': 10, '2^2': 10} | firma C4 OK=True
+
+Total C4 certificados en la ventana: 2 (se listan hasta 6).
+
+==============================================================================
+SECCION 3 — 'c1=0 vs c1!=0' es una proyeccion binaria, no la ley
+==============================================================================
+La regla del Paso 9 (par => V4, no par => D4) colapsa 3 tipos en 2.
+Contamos sus falsos verdes contra la ley de dos caracteres:
+
+  (tipo real, prediccion por paridad) -> conteo
+    ('C4', 'D4'): 2
+    ('D4', 'D4'): 840
+    ('V4', 'D4'): 18
+    ('V4', 'V4'): 34
+
+Falsos verdes 'V4 leido como D4' (a!=0, [N]=1): 3 ejemplos mostrados
+    a=-6 c=7: delta=8 N=9 (cuadrado), tipo real V4
+    a=-6 c=16: delta=-28 N=576 (cuadrado), tipo real V4
+    a=-5 c=10: delta=-15 N=400 (cuadrado), tipo real V4
+Falsos verdes 'C4 leido como D4' (a!=0, [N]=[delta]): 2 ejemplos mostrados
+    a=-5 c=5: delta=5 N=125, tipo real C4
+    a=5 c=5: delta=5 N=125, tipo real C4
+
+La proyeccion es unidireccional: no produce falsos V4 (a=0 => V4),
+pero sobre-llama D4 en todo el estrato C4 y en los V4 con a!=0.
+
+==============================================================================
+SECCION 4 — complejo de incidencia de factores entre estratos
+==============================================================================
+miembros: 13   factores distintos: 18
+Factores compartidos por >=2 miembros:
+  deg 2: (1, -2, 5)  ->  ['a_disjuntas', 'a_encadenadas']
+  deg 2: (1, 1, 5)  ->  ['b_arbol', 'base', 'B']
+  deg 2: (1, 2, 5)  ->  ['falsadorB_v2', 'd_1cruzado', 'A', 'C']
+  deg 2: (1, 4, 5)  ->  ['a_encadenadas', 'd_1cruzado']
+  deg 2: (1, 0, 5)  ->  ['falsadorB_v2', 'd_1cruzado', 'U', 'V']
+  deg 4: (1, -2, 5, -10, 25)  ->  ['U', 'V']
+  deg 4: (1, 0, 2, 0, 25)  ->  ['d_1cruzado', 'U', 'V']
+  deg 8: (1, -3, 8, -21, 58, -105, 200, -375, 625)  ->  ['b_arbol', 'base', 'B']
+
+rango de la matriz de incidencia: 10
+nulidad por filas (relaciones entre miembros): 3
+nulidad por columnas (relaciones entre factores): 8
+componentes conexas: 4
+  C1: miembros=['paso5_final']  factores=1
+  C2: miembros=['c_ciclo']  factores=2
+  C3: miembros=['b_arbol', 'base', 'B']  factores=2
+  C4: miembros=['falsadorB_v2', 'a_disjuntas', 'a_encadenadas', 'd_1cruzado', 'A', 'C', 'U', 'V']  factores=13
+
+Lectura:
+- b_arbol=base=B y U=V son aristas planas (P_1 identico); no son simetrias nuevas.
+- A y C comparten [1,2,5] y P_E, pero el bloque 8 difiere: 8 (A) vs 2+6 (C).
+- La componente grande conecta los estratos por factores atomicos recurrentes
+  ([1,2,5], [1,4,5], [1,0,5], Q3, Q5); el complejo es el objeto global,
+  no cada P_1 por separado.
+
+==============================================================================
+SECCION 5 — diccionario Y: todo factor es T^d g(T+5/T)
+==============================================================================
+  deg 10  g(Y)=[-144, 118, 55, -23, -3, 1]  
+  deg  2  g(Y)=[2, 1]    N=-16 [N]=-1
+  deg  2  g(Y)=[0, 1]    N=-20 [N]=-5
+  deg  4  g(Y)=[-12, 0, 1]    tipo=V4 [delta]=3 [N]=1  N=64 [N]=1
+  deg  2  g(Y)=[-2, 1]    N=-16 [N]=-1
+  deg  4  g(Y)=[2, -4, 1]    tipo=D4 [delta]=2 [N]=41  N=164 [N]=41
+  deg  4  g(Y)=[-6, 0, 1]    tipo=V4 [delta]=6 [N]=1  N=196 [N]=1
+  deg  2  g(Y)=[4, 1]    N=-4 [N]=-1
+  deg  6  g(Y)=[-8, -16, 0, 1]  
+  deg  2  g(Y)=[1, 1]    N=-19 [N]=-19
+  deg  8  g(Y)=[28, 24, -12, -3, 1]  
+  deg  4  g(Y)=[-10, -1, 1]    tipo=D4 [delta]=41 [N]=5  N=80 [N]=5
+  deg  6  g(Y)=[-4, -12, 1, 1]  
+  deg  4  g(Y)=[-8, 0, 1]    tipo=V4 [delta]=2 [N]=1  N=144 [N]=1
+  deg  8  g(Y)=[28, 36, -11, -4, 1]  
+  deg  2  g(Y)=[-4, 1]    N=-4 [N]=-1
+  deg  6  g(Y)=[18, -14, -2, 1]  
+  deg  4  g(Y)=[-5, -2, 1]    tipo=D4 [delta]=6 [N]=145  N=145 [N]=145
+
+El diccionario reduce el problema de factorizacion a:
+  (1) factorizar g sobre Q (grado d), y
+  (2) calcular los caracteres cuadraticos sqrt(Y_i^2-20).
+Para d=1 (eliptica) queda un caracter; para d=2 (cuartico), dos;
+para d=3 (sextica) y d=4 (octica), el grupo es un subgrupo de
+(Z/2)^d semidirecto S_d y la clasificacion se hace por el cuerpo
+de escision de g y la forma normica prod_i (Y_i^2-20).
+
+PASO 10 COMPLETO.

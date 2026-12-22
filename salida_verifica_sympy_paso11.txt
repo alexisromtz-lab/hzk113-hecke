@@ -1,0 +1,18 @@
+verificador sympy Paso 11
+
+Sexticas (esperado W(C_3) = 48):
+  C              orden= 48 OK
+  a_encadenadas  orden= 48 OK
+  c_ciclo        orden= 48 OK
+
+Plegados g de las octicas (esperado S4 = 24):
+  A              orden= 24 OK
+  base           orden= 24 OK
+
+Casos C4 con clases 5, 29 y 41 (esperado C4 = 4):
+  a=  -5 c=   5 orden=4 OK ciclico=True
+  a=  20 c=  80 orden=4 OK ciclico=True
+  a= -15 c=  49 orden=4 OK ciclico=True
+  a= -30 c= 184 orden=4 OK ciclico=True
+
+VEREDICTO: OK si todas las lineas dicen OK.

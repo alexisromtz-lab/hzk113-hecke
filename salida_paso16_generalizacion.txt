@@ -1,0 +1,130 @@
+==============================================================================
+SECCION A - generalizacion 4*ell: ley de orden y censo
+==============================================================================
+plegamiento T -> T + ell/T; P_ell(T)=T^4 g(T+ell/T):
+  T^8 +(4ell-s)T^6 +(6ell^2-2s ell+p)T^4 +(4ell^3-s ell^2)T^2 +ell^4
+d_i = u_i - 4ell; q = f(4ell) = p - 4ell s + 16 ell^2
+|Gal(g)|=2^(1+ru), |V|=2^rv, |Gal(P8)|=2^(1+ru+rv)
+(prueba por grados: L=K_f(sqrt u1,sqrt u2,sqrt d1,sqrt d2))
+
+censo principal |s|<=12, |p|<=25:
+ell 4ell  validos estratos old_fail corr_fail
+  2    8      792       11        1         0
+  3   12      792        9        0         0
+  5   20      792        8        0         0
+  7   28      792        7        0         0
+ 11   44      792        6        0         0
+ 13   52      792        6        0         0
+
+(En esta caja ell=5 reproduce los 8 estratos del Paso 15;
+ el numero de estratos cambia con ell segun las clases de d_i.)
+
+(23,107) en distintos ell:
+  ell= 2: Delta=101 ru=2 rv=2 tipo=D4 |V|=4 |Gal(P8)|=32 t=(t1,tq)=(False, False)
+  ell= 3: Delta=101 ru=2 rv=2 tipo=D4 |V|=4 |Gal(P8)|=32 t=(t1,tq)=(False, False)
+  ell= 5: Delta=101 ru=2 rv=2 tipo=D4 |V|=4 |Gal(P8)|=32 t=(t1,tq)=(False, False)
+  ell= 7: Delta=101 ru=2 rv=2 tipo=D4 |V|=4 |Gal(P8)|=32 t=(t1,tq)=(False, False)
+  ell=11: Delta=101 ru=2 rv=2 tipo=D4 |V|=4 |Gal(P8)|=32 t=(t1,tq)=(False, False)
+  ell=13: Delta=101 ru=2 rv=2 tipo=D4 |V|=4 |Gal(P8)|=32 t=(t1,tq)=(False, False)
+
+==============================================================================
+SECCION B - falsadores del criterio racional simple
+==============================================================================
+condicion vieja: [q] en <[p],[Delta]> en Q^x/Q^x2
+contraste: t_q exacto (q in H=<u1,u2> en K_f^x/cuadrados)
+
+caja |s|<=25, |p|<=36: 2852 validos por ell
+ell  validos old_fail corr_fail
+  2     2852        1         0
+  3     2852        0         0
+  5     2852        2         0
+  7     2852        1         0
+ 11     2852        0         0
+ 13     2852        1         0
+
+detalle de los falsadores de la caja:
+ell    s    p Delta     q   r ru rv tipo  |G| old_span old|G|
+  2    7    4    33    12   3  1  1   V4    8    False     16
+  5   16   16   192    96   2  1  1   V4    8    False     16
+  5   19    1   357    21  17  1  1   V4    8    False     16
+  7   23   36   385   176  11  1  1   V4    8    False     16
+ 13   17   36   145  1856   5  1  1   V4    8    False     16
+
+busqueda dirigida ell=3 y ell=7 (s en [-100,100], p=p0^2, p0<=50):
+  ell=3: 6 falsadores; primeros: [(51, 576, 297, 108), (59, 676, 777, 112), (63, 625, 1469, 13), (84, 1296, 1872, 432)]
+  ell=7: 7 falsadores; primeros: [(23, 36, 385, 176), (26, 16, 612, 72), (32, 144, 448, 32), (42, 400, 164, 8)]
+
+certificado algebraico en ell=7, (s,p)=(23,36):
+  Delta=385=(23-12)(23+12)=11*35, r=s-2p0=11
+  u1=(23/2+1/2*sqrt(385))
+  u1*r = ((11/2+1/2*sqrt(385)))^2  => [u1]=[r]
+  q=f(28)=176=16*11 => [q]=[r], luego q in H
+  pero [q]=11 no esta en <[p]=1,[Delta]=385> = {1,385}
+  => rv exacto=1, |Gal(P8)|=8; criterio viejo daria 16
+
+==============================================================================
+SECCION C - criterio corregido y conteo
+==============================================================================
+H=langle [u1],[u2] rangle en K_f^x/K_f^x2, q=f(4ell) racional.
+Clases racionales de H:
+  - siempre contiene [p] (de u1*u2=p);
+  - si p=p0^2, contiene el residuo r=s-2p0, pues
+    Delta=(s-2p0)(s+2p0) y u1*r=((r+sqrt(Delta))/2)^2.
+    (Si p no es cuadrado racional, u1 no puede tener clase racional: 
+     Norm(u1)=p no seria cuadrado racional.)
+Por tanto, levantando a Q^x/Q^x2 modulo el nucleo {1,[Delta]}:
+  p no cuadrado racional: q in H <=> [q] en <[p],[Delta]>
+  p=p0^2:                q in H <=> [q] en <[r],[Delta]>
+
+verificacion: 6 primos x 2852 pares de la caja = 17112 casos
+  criterio viejo: 5 fallos (todos V4/ru=1/t=(F,T): rv exacto 1,
+  rv viejo 2, |Gal| exacto 8 vs 16)
+  criterio corregido: 0 fallos
+La ley de orden |Gal|=2^(1+ru+rv) no se falsa; solo se corrige
+el atajo para calcular rv cuando p es cuadrado racional.
+
+==============================================================================
+SECCION D - modelo exacto generalizado y Chebotarev con P_ell
+==============================================================================
+(7,4) ell=2 [falsador V4 rv1] m=2 |Gal|=8 chi2=1.19 n=165
+  pred: {'1^8': 0.125, '2^4': 0.625, '4^2': 0.25}
+  obs : {'1^8': 0.097, '2^4': 0.6424, '4^2': 0.2606}
+(16,16) ell=5 [falsador V4 rv1] m=2 |Gal|=8 chi2=0.83 n=165
+  pred: {'1^8': 0.125, '2^4': 0.625, '4^2': 0.25}
+  obs : {'1^8': 0.103, '2^4': 0.6303, '4^2': 0.2667}
+(23,36) ell=7 [falsador V4 rv1] m=2 |Gal|=8 chi2=3.21 n=163
+  pred: {'1^8': 0.125, '2^4': 0.625, '4^2': 0.25}
+  obs : {'1^8': 0.0798, '2^4': 0.6442, '4^2': 0.2761}
+(23,107) ell=3 [generico D4 rv2] m=4 |Gal|=32 chi2=4.74 n=163
+  pred: {'1^8': 0.0312, '2^2*1^4': 0.1875, '2^4': 0.4062, '4^2': 0.375}
+  obs : {'1^8': 0.0184, '2^2*1^4': 0.2086, '2^4': 0.3374, '4^2': 0.4356}
+(23,107) ell=7 [generico D4 rv2] m=4 |Gal|=32 chi2=3.92 n=162
+  pred: {'1^8': 0.0312, '2^2*1^4': 0.1875, '2^4': 0.4062, '4^2': 0.375}
+  obs : {'1^8': 0.0123, '2^2*1^4': 0.1543, '2^4': 0.4074, '4^2': 0.4259}
+
+Los falsadores V4/rv=1 tienen |Gal|=8 y soporte {1^8,2^4,4^2};
+el criterio viejo (rv=2) predecia |Gal|=16. El modelo exacto
+con P_ell y primos q<=1000 confirma |Gal|=8.
+
+==============================================================================
+RESUMEN PASO 16
+==============================================================================
+1. El diccionario 20 -> 4*ell generaliza la arquitectura:
+   P_ell(T)=T^4 g(T+ell/T), d_i=u_i-4*ell, q=f(4*ell),
+   |Gal(g)|=2^(1+ru), |V|=2^rv, |Gal(P8)|=2^(1+ru+rv).
+   La ley de orden es algebraica y no tiene falsadores.
+2. El criterio simple [q] en <[p],[Delta]> SI se falsa:
+   ell=2 (7,4), ell=3 (51,576), ell=5 (16,16)/(19,1),
+   ell=7 (23,36), ell=13 (17,36): t_q verdadero y span viejo falso;
+   todos V4/ru=1, rv exacto 1 vs viejo 2, orden 8 vs 16.
+3. El residuo r=s-2sqrt(p) (solo si p=p0^2) corrige el criterio:
+   Delta=(s-2p0)(s+2p0), u1*r=((r+sqrt(Delta))/2)^2, [u1]=[r].
+   Criterio: p cuadrado => [q] en <[r],[Delta]>; si no, <[p],[Delta]>.
+   0 fallos en 6*2852=17112 casos; 5 falsadores en esa caja.
+4. ModelL con P_ell valida Chebotarev en ell=2,3,5,7
+   (chi2<=4.74 en primos q<=1000) y confirma orden 8 en falsadores.
+5. Proyeccion: el residuo r es una clase racional unaria de u1 que
+   solo aparece en la subfamilia p=cuadrado; el criterio viejo veia
+   solo la clase binaria [p]=[u1][u2]. El invariante nuevo es r.
+
+PASO 16 COMPLETO.

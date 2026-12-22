@@ -1,0 +1,5 @@
+f = x**4 - 4*x**2 + 2  disc = 2048
+  u= (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1), Fraction(0, 1))  f(u)= (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))
+  u= (Fraction(0, 1), Fraction(-3, 1), Fraction(0, 1), Fraction(1, 1))  f(u)= (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))
+barrido ell:
+  ell=1/2 Q=2 ru=3 rd=1 M=[None, None, None, None] alineado=False

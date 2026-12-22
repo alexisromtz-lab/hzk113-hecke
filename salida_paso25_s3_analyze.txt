@@ -1,0 +1,17 @@
+### f = x**3 - 4*x + 1  D = 229  roots=[-2.1149, 0.2541, 1.8608]
+  ell= 1 Q=        49 q=-Q=        -49 Qsq=True  ru=3 rv=0 rd=1  M=[7, 7, 7]  Gal(g_d)=12  P12degs=[1]
+       gd=Z**6 + 12*Z**4 + 44*Z**2 + 49  fac=(1, [(Z**6 + 12*Z**4 + 44*Z**2 + 49, 1)])
+  ell= 2 Q=       481 q=-Q=       -481 Qsq=False  ru=3 rv=3 rd=3  M=[None, None, None]  Gal(g_d)=48  P12degs=[1]
+       gd=Z**6 + 24*Z**4 + 188*Z**2 + 481  fac=(1, [(Z**6 + 24*Z**4 + 188*Z**2 + 481, 1)])
+  ell= 3 Q=      1681 q=-Q=      -1681 Qsq=True  ru=3 rv=0 rd=1  M=[7, 7, 7]  Gal(g_d)=12  P12degs=[1]
+       gd=Z**6 + 36*Z**4 + 428*Z**2 + 1681  fac=(1, [(Z**6 + 36*Z**4 + 428*Z**2 + 1681, 1)])
+  ell= 4 Q=      4033 q=-Q=      -4033 Qsq=False  ru=3 rv=3 rd=3  M=[None, None, None]  Gal(g_d)=48  P12degs=[1]
+       gd=Z**6 + 48*Z**4 + 764*Z**2 + 4033  fac=(1, [(Z**6 + 48*Z**4 + 764*Z**2 + 4033, 1)])
+  ell= 5 Q=      7921 q=-Q=      -7921 Qsq=True  ru=3 rv=0 rd=1  M=[7, 7, 7]  Gal(g_d)=12  P12degs=[1]
+       gd=Z**6 + 60*Z**4 + 1196*Z**2 + 7921  fac=(1, [(Z**6 + 60*Z**4 + 1196*Z**2 + 7921, 1)])
+  ell= 6 Q=     13729 q=-Q=     -13729 Qsq=False  ru=3 rv=3 rd=3  M=[None, None, None]  Gal(g_d)=48  P12degs=[1]
+       gd=Z**6 + 72*Z**4 + 1724*Z**2 + 13729  fac=(1, [(Z**6 + 72*Z**4 + 1724*Z**2 + 13729, 1)])
+  ell= 7 Q=     21841 q=-Q=     -21841 Qsq=False  ru=3 rv=3 rd=3  M=[None, None, None]  Gal(g_d)=48  P12degs=[1]
+       gd=Z**6 + 84*Z**4 + 2348*Z**2 + 21841  fac=(1, [(Z**6 + 84*Z**4 + 2348*Z**2 + 21841, 1)])
+  ell= 8 Q=     32641 q=-Q=     -32641 Qsq=False  ru=3 rv=3 rd=3  M=[None, None, None]  Gal(g_d)=48  P12degs=[1]
+       gd=Z**6 + 96*Z**4 + 3068*Z**2 + 32641  fac=(1, [(Z**6 + 96*Z**4 + 3068*Z**2 + 32641, 1)])

@@ -1,0 +1,178 @@
+PASO 8 HZK_113: origen de 8->6+2 y escision mod q de los cuarticos
+==============================================================================
+SECCION 1 — H^0(K_C), accion del grupo residual y bloques 2s_j
+==============================================================================
+Para cada curva: Q_i se leen en coordenadas plantilla; x4 es la
+variable aislada del grafo (4,1) y sigma = diag(1,1,1,1,-1).
+Residuo: omega_i = x_i Res(Omega/(Q1 Q2 Q3)); sigma^*(omega_i) =
+-eps_i * det(sigma) * omega_i = -eps_i * omega_i (det sigma = -1,
+matriz inducida en las Q = I). Asi dim H^0(K_C)^+ = 1 (omega_4)
+y dim H^0(K_C)^- = 4 (omega_0..omega_3); bloques 2s_j = (2, 8).
+
+------------------------------------------------------------------------------
+CASO base
+------------------------------------------------------------------------------
+x4 aparece solo en x4^2 en Q1,Q2,Q3 => sigma = diag(1,1,1,1,-1) OK
+aristas plantilla = [(0, 2), (0, 3), (1, 2)] | originales = [(0, 1), (1, 2), (2, 3)] | componentes = [4, 1]
+Aut(C) ∩ W(C_5) (matrices mod +-I): 2 elementos
+   no trivial: [[1, 0, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 4]]
+   => solo {id, sigma}: sin simetria de coordenadas adicional
+
+Ns = [4, 42, 94, 654, 3344]
+S_r = [2, -16, 32, -28, -218]
+P_1(T) = [1, -2, 10, -28, 77, -152, 385, -700, 1250, -1250, 3125]
+factores (ascendentes):
+   deg 2: [1, 1, 5]   [irreducible: mod 2]
+   deg 8: [1, -3, 8, -21, 58, -105, 200, -375, 625]   [irreducible: mod 11]
+grados de factores reales = [2, 8] | bloques gruesos 2s_j = [2, 8]
+E = C/sigma (interseccion de 2 cuadricas en P^3):
+   |E(F5)| = 7 | |E(F25)| = 35 | traza = -1 | P_E = [1, 1, 5]
+P_inv  = P_E                 = [1, 1, 5]  (grado 2, bloque 2 = s=1)
+P_anti = P_1 / P_E           = [1, -3, 8, -21, 58, -105, 200, -375, 625]
+         factores en P_anti  : [(8, [1, -3, 8, -21, 58, -105, 200, -375, 625])]
+         grados P_anti       = [8]
+=> resultado: bloque 8 exacto (irreducible)
+------------------------------------------------------------------------------
+CASO A
+------------------------------------------------------------------------------
+x4 aparece solo en x4^2 en Q1,Q2,Q3 => sigma = diag(1,1,1,1,-1) OK
+aristas plantilla = [(0, 2), (0, 3), (1, 2)] | originales = [(0, 1), (1, 2), (2, 3)] | componentes = [4, 1]
+Aut(C) ∩ W(C_5) (matrices mod +-I): 2 elementos
+   no trivial: [[1, 0, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 4]]
+   => solo {id, sigma}: sin simetria de coordenadas adicional
+
+Ns = [4, 34, 76, 686, 3364]
+S_r = [2, -8, 50, -60, -238]
+P_1(T) = [1, -2, 6, -26, 65, -104, 325, -650, 750, -1250, 3125]
+factores (ascendentes):
+   deg 2: [1, 2, 5]   [irreducible: mod 3]
+   deg 8: [1, -4, 9, -24, 68, -120, 225, -500, 625]   [irreducible: mod 3]
+grados de factores reales = [2, 8] | bloques gruesos 2s_j = [2, 8]
+E = C/sigma (interseccion de 2 cuadricas en P^3):
+   |E(F5)| = 8 | |E(F25)| = 32 | traza = -2 | P_E = [1, 2, 5]
+P_inv  = P_E                 = [1, 2, 5]  (grado 2, bloque 2 = s=1)
+P_anti = P_1 / P_E           = [1, -4, 9, -24, 68, -120, 225, -500, 625]
+         factores en P_anti  : [(8, [1, -4, 9, -24, 68, -120, 225, -500, 625])]
+         grados P_anti       = [8]
+=> resultado: bloque 8 exacto (irreducible)
+------------------------------------------------------------------------------
+CASO B
+------------------------------------------------------------------------------
+x4 aparece solo en x4^2 en Q1,Q2,Q3 => sigma = diag(1,1,1,1,-1) OK
+aristas plantilla = [(0, 2), (0, 3), (1, 2)] | originales = [(0, 1), (1, 2), (2, 3)] | componentes = [4, 1]
+Aut(C) ∩ W(C_5) (matrices mod +-I): 2 elementos
+   no trivial: [[1, 0, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 4]]
+   => solo {id, sigma}: sin simetria de coordenadas adicional
+
+Ns = [4, 42, 94, 654, 3344]
+S_r = [2, -16, 32, -28, -218]
+P_1(T) = [1, -2, 10, -28, 77, -152, 385, -700, 1250, -1250, 3125]
+factores (ascendentes):
+   deg 2: [1, 1, 5]   [irreducible: mod 2]
+   deg 8: [1, -3, 8, -21, 58, -105, 200, -375, 625]   [irreducible: mod 11]
+grados de factores reales = [2, 8] | bloques gruesos 2s_j = [2, 8]
+E = C/sigma (interseccion de 2 cuadricas en P^3):
+   |E(F5)| = 7 | |E(F25)| = 35 | traza = -1 | P_E = [1, 1, 5]
+P_inv  = P_E                 = [1, 1, 5]  (grado 2, bloque 2 = s=1)
+P_anti = P_1 / P_E           = [1, -3, 8, -21, 58, -105, 200, -375, 625]
+         factores en P_anti  : [(8, [1, -3, 8, -21, 58, -105, 200, -375, 625])]
+         grados P_anti       = [8]
+=> resultado: bloque 8 exacto (irreducible)
+------------------------------------------------------------------------------
+CASO C
+------------------------------------------------------------------------------
+x4 aparece solo en x4^2 en Q1,Q2,Q3 => sigma = diag(1,1,1,1,-1) OK
+aristas plantilla = [(0, 2), (0, 3), (1, 2)] | originales = [(0, 1), (1, 2), (2, 3)] | componentes = [4, 1]
+Aut(C) ∩ W(C_5) (matrices mod +-I): 2 elementos
+   no trivial: [[1, 0, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 4]]
+   => solo {id, sigma}: sin simetria de coordenadas adicional
+
+Ns = [2, 24, 92, 656, 3052]
+S_r = [4, 2, 34, -30, 74]
+P_1(T) = [1, -4, 7, -18, 56, -124, 280, -450, 875, -2500, 3125]
+factores (ascendentes):
+   deg 2: [1, -4, 5]   [irreducible: mod 3]
+   deg 2: [1, 2, 5]   [irreducible: mod 3]
+   deg 6: [1, -2, 1, -2, 5, -50, 125]   [irreducible: mod 47]
+grados de factores reales = [2, 2, 6] | bloques gruesos 2s_j = [2, 8]
+E = C/sigma (interseccion de 2 cuadricas en P^3):
+   |E(F5)| = 8 | |E(F25)| = 32 | traza = -2 | P_E = [1, 2, 5]
+P_inv  = P_E                 = [1, 2, 5]  (grado 2, bloque 2 = s=1)
+P_anti = P_1 / P_E           = [1, -6, 14, -16, 18, -80, 350, -750, 625]
+         factores en P_anti  : [(2, [1, -4, 5]), (6, [1, -2, 1, -2, 5, -50, 125])]
+         grados P_anti       = [2, 6]
+=> resultado: bloque 8 REFINA en 2 + 6
+   el 2 que sale del bloque 8 es [1, -4, 5] (traza = 4 )
+
+==============================================================================
+RESUMEN SECCION 1
+==============================================================================
+caso | bloque 2 = s=1 (inv, E=C/sigma) | bloque 8 = s=4 (anti, Prym) | resultado
+base | P_E=[1, 1, 5]                | grados(P_anti)=[8]        | bloque 8 exacto (irreducible)
+A    | P_E=[1, 2, 5]                | grados(P_anti)=[8]        | bloque 8 exacto (irreducible)
+B    | P_E=[1, 1, 5]                | grados(P_anti)=[8]        | bloque 8 exacto (irreducible)
+C    | P_E=[1, 2, 5]                | grados(P_anti)=[2, 6]        | bloque 8 REFINA en 2 + 6
+
+Conclusion: en los cuatro miembros el bloque 2 (s=1, subespacio
+invariante dim 1 = span{omega_4}, cociente E=C/sigma) queda
+irreducible. En C el bloque 8 (s=4, subespacio anti-invariante
+dim 4 = span{omega_0..omega_3}, Prym) se parte exactamente en 2+6:
+dentro del Prym hay un sumando racional de dimension 1 (factor
+deg 2) y otro de dimension 3 (factor deg 6). No aparece simetria
+monomial adicional: el refinamiento es una escision de isogenias
+del Prym, no un nuevo automorfismo de coordenadas en W(C_5).
+
+==============================================================================
+SECCION 2 — escision mod q de los cuarticos 25T^4 + c T^2 + 1
+==============================================================================
+------------------------------------------------------------------------------
+f1 = 1 + 4T^2 + 25T^4
+------------------------------------------------------------------------------
+identidad: (5T^2 + sqrt(6)T + 1)(5T^2 - sqrt(6)T + 1)
+           = 25T^4 + (10 - 6)T^2 + 1 = f1 = 1 + 4T^2 + 25T^4
+discriminante de cada cuadratica = 6-20 = -14 (-14)
+campo de escision = Q(sqrt(6), sqrt(-14))  (biquadratico, grado 4)
+Gal(f/Q) = V4 = (Z/2)^2, regular sobre las 4 raices.
+Sobre pares reciprocas (alpha -> 1/(5 alpha)) y signo (T->-T):
+  V4 = { (0,0), (1,1) } (signos diagonales = escalares) x S2
+  elementos no identidad con tipo de ciclo 2^2; nunca 4 ni 1^2*2
+  (el subgrupo de signos (Z/2)^2 daria 1^2*2 y queda EXCLUIDO)
+
+q <= 100: excluidos (primo divide disc/lider): [2, 3, 5, 7]
+q squarefree verificados: 21 | patrones: {'2^2': 18, '1^4': 3}
+primos con escision completa 1^4: [19, 23, 71]
+ejemplo de 2^2: 11 | ejemplo de 1^4: 19
+ley: 1^4 <=> (6/q)=+1 y (-14/q)=+1; en otro caso 2^2 (nunca 4 ni 1^2*2)
+=> ley de residuos cuadraticos verificada para todo q squarefree <= 100
+
+------------------------------------------------------------------------------
+f2 = 1 + 2T^2 + 25T^4
+------------------------------------------------------------------------------
+identidad: (5T^2 + sqrt(8)T + 1)(5T^2 - sqrt(8)T + 1)
+           = 25T^4 + (10 - 8)T^2 + 1 = f2 = 1 + 2T^2 + 25T^4
+discriminante de cada cuadratica = 8-20 = -12 (-12)
+campo de escision = Q(sqrt(2), sqrt(-3))   (biquadratico, grado 4)
+Gal(f/Q) = V4 = (Z/2)^2, regular sobre las 4 raices.
+Sobre pares reciprocas (alpha -> 1/(5 alpha)) y signo (T->-T):
+  V4 = { (0,0), (1,1) } (signos diagonales = escalares) x S2
+  elementos no identidad con tipo de ciclo 2^2; nunca 4 ni 1^2*2
+  (el subgrupo de signos (Z/2)^2 daria 1^2*2 y queda EXCLUIDO)
+
+q <= 100: excluidos (primo divide disc/lider): [2, 3, 5]
+q squarefree verificados: 22 | patrones: {'1^4': 5, '2^2': 17}
+primos con escision completa 1^4: [7, 31, 73, 79, 97]
+ejemplo de 2^2: 11 | ejemplo de 1^4: 7
+ley: 1^4 <=> (2/q)=+1 y (-3/q)=+1; en otro caso 2^2 (nunca 4 ni 1^2*2)
+=> ley de residuos cuadraticos verificada para todo q squarefree <= 100
+
+==============================================================================
+RESUMEN SECCION 2
+==============================================================================
+Los dos cuarticos son bicuadraticos con Gal = V4 y escision gobernada
+por DOS caracteres cuadraticos independientes (Ley de Legendre).
+No hay ley de residuos bicuadraticos/cuartiles: V4 tiene exponente 2.
+V4 se realiza dentro de W(C_2) <= W(C_5) como el subgrupo de signos
+diagonales (escalares) x S2; el subgrupo de los cuatro signos queda
+descartado por los datos (no aparece 1^2*2 en ningun primo).
+
+PASO 8 COMPLETO.

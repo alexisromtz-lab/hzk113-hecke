@@ -1,0 +1,20 @@
+casos S3 validos: 1248
+(P12_red, g_red, |Gal g_d|, Qsq, Q/D sq): cuenta
+   (False, False, 48, False, False) 1204
+   (False, False, 12, False, False) 23
+   (False, False, 12, True, False) 9
+   (False, False, 48, True, False) 9
+   (False, False, 48, False, True) 2
+   (False, False, 12, False, True) 1
+
+-- P12 REDUCIBLES --
+
+-- q CUADRADO (central-like) --
+Traceback (most recent call last):
+  File "hzk113_paso23_s3_scan.py", line 88, in <module>
+    main()
+  File "hzk113_paso23_s3_scan.py", line 80, in main
+    print(f"  p={r['p']:3d} q={r['qq']:3d} ell={r['ell']:2d} Q={r['Q']:8d}"
+  File "sympy/core/expr.py", line 418, in __format__
+    return super().__format__(format_spec)
+TypeError: unsupported format string passed to Integer.__format__

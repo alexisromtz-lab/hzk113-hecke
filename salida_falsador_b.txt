@@ -1,0 +1,15 @@
+=== H_ZK_112 / Falsador B: un termino cruzado lambda=1, p=5 ===
+r=1: q=5^1, |C(F_q)| = 0
+r=2: q=5^2, |C(F_q)| = 60
+r=3: q=5^3, |C(F_q)| = 0
+r=4: q=5^4, |C(F_q)| = 1276
+r=5: q=5^5, |C(F_q)| = 0
+N_1,A,B odd r = 0 verificado/pre-registrado; Ns = [0, 60, 0, 1276, 0]
+S_r = 5^r + 1 - N_r = [6, -34, 126, -650, 3126]
+e_1..e_5 = [6, 35, 180, 919, 4614]
+P_1(T) grado = 10
+P_1(T) coeffs asc c_0..c_10 = [1, -6, 35, -180, 919, -4614, 4595, -4500, 4375, -3750, 3125]
+ecuacion funcional P_1(T)=5^5 T^10 P_1(1/(5T)): OK
+factores cuadraticos elipticos hallados (trazas a): []
+grado del resto = 10
+resto asc = ['1', '-6', '35', '-180', '919', '-4614', '4595', '-4500', '4375', '-3750', '3125']

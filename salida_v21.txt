@@ -1,0 +1,168 @@
+==============================================================================
+1. AUDITORIA S3 CRUZADA (f=x^3-4x+1, ell=2, |Gal(g_d)|=48)
+==============================================================================
+f = x**3 - 4*x + 1  Delta = 229  ell = 2
+ru=3 rv=3 rd=3 dim(U+D)=6 dim(D∩U)=0 dim(D∩V)=3
+base U (= raices u_i): True
+base W=U⊕D (primeras ru=3 son u_i, luego complemento V desde d_i):
+   B_W = [u1,u2,u3 | extension] ; len = 6
+coordenadas de [d_i] en base de W (mascaras 6 bits): ['001000', '010000', '100000'] valor int: [8, 16, 32]
+coordenadas de [d_i] en base de U (3 bits): ['None', 'None', 'None'] valor int: [None, None, None]
+rango M en W = 3  rango M en U = 0
+matriz 3x6 M_W (filas [d1;d2;d3], columnas [u1,u2,u3 | V]):
+    [0, 0, 0, 1, 0, 0]
+    [0, 0, 0, 0, 1, 0]
+    [0, 0, 0, 0, 0, 1]
+
+Accion de transposicion tau=(12) y 3-ciclo sigma=(123):
+  tau  sobre ([u1],[u2],[u3]) y ([d1],[d2],[d3]) = perm [1, 0, 2]
+       matriz (columnas=imagenes): [[0, 1, 0], [1, 0, 0], [0, 0, 1]]
+       misma matriz en U y en D: True
+  sigma sobre ([u1],[u2],[u3]) y ([d1],[d2],[d3]) = perm [1, 2, 0]
+       matriz (columnas=imagenes): [[0, 0, 1], [1, 0, 0], [0, 1, 0]]
+       misma matriz en U y en D: True
+  relation_space U: [0]  D: [0]
+=> CAUSA de 'rango 3 != I3': (a) D NO esta contenido en U.
+   dim(D∩U)=0, W=U⊕D (dim 6). No hay endomorfismo de U de rango 3
+   distinto de I3 (End_{F2[S3]}(F2^3)=span{I, J-I}, dim 2).
+   El rango 3 es la inclusion D↪W=[0|I3], no una matriz en End(U).
+   La accion de G sobre [d_i] coincide con la de [u_i] (opcion c falsa),
+   y la base natural [u_i] es libre (opcion b falsa).
+
+------------------------------------------------------------------------------
+C3 DIAGONAL: f=x^3-3x^2-6x-1, ell=1, |Gal(g_d)|=12
+------------------------------------------------------------------------------
+f = x**3 - 3*x**2 - 6*x - 1  disc = 729
+ru=2 rv=0 rd=2 dim(U+D)=2 dim(D∩U)=2
+mascaras cuadradas de us (relation_space): [0, 7]
+base B_U (ru=2): True
+coordenadas [d_i] en B_U: máscaras = [1, 2, 3]  binario = ['01', '10', '11']
+M=[1,2,3] = 01,10,11 sobre base de ru=2; 11=u1+u2=u3 (u1u2u3=1)
+rank M en U = 2  (ru=2) ; diagonal confirmada.
+
+Tabla de rango de permutacion r(G)=orbitales en X×X:
+   d=2,C2   |G|= 2 r(G)=2  (2^r-1=3)
+   d=3,S3   |G|= 6 r(G)=2  (2^r-1=3)
+   d=3,C3   |G|= 3 r(G)=3  (2^r-1=7)
+   d=4,S4   |G|=24 r(G)=2  (2^r-1=3)
+   d=4,A4   |G|=12 r(G)=2  (2^r-1=3)
+   d=4,D4   |G|= 8 r(G)=3  (2^r-1=7)
+   d=4,C4   |G|= 4 r(G)=4  (2^r-1=15)
+   d=4,V4   |G|= 4 r(G)=4  (2^r-1=15)
+
+==============================================================================
+2. COCICLO NO ESCINDIDO (C4, f=x^4-4x^2+2, ell=1/2)
+==============================================================================
+f = x**4 - 4*x**2 + 2  disc = 2048
+raices (orden alpha1,-alpha1,alpha3,-alpha3): OK
+Identidades algebraicas exactas en K:
+  d1*d2             : cuadrado=True  raiz=(Fraction(0, 1), Fraction(-3, 1), Fraction(0, 1), Fraction(1, 1))
+  d1*d3             : cuadrado=True  raiz=(Fraction(2, 1), Fraction(1, 1), Fraction(-1, 1), Fraction(0, 1))
+  d1*d2*d3*d4       : cuadrado=True  raiz=(Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1), Fraction(0, 1))
+  (d1*d2 = 2-sqrt2 = u3^2; d1*d3 = (alpha1-sqrt2)^2; d1d2d3d4 = f(2)=2 = (sqrt2)^2)
+  d1*d2: cuadrado=True raiz=(Fraction(0, 1), Fraction(-3, 1), Fraction(0, 1), Fraction(1, 1))
+  d1*d3: cuadrado=True raiz=(Fraction(2, 1), Fraction(1, 1), Fraction(-1, 1), Fraction(0, 1))
+  d1*d4: cuadrado=True raiz=(Fraction(-2, 1), Fraction(3, 1), Fraction(1, 1), Fraction(-1, 1))
+  d2*d3: cuadrado=True raiz=(Fraction(-2, 1), Fraction(-3, 1), Fraction(1, 1), Fraction(1, 1))
+  d2*d4: cuadrado=True raiz=(Fraction(-2, 1), Fraction(1, 1), Fraction(1, 1), Fraction(0, 1))
+  d3*d4: cuadrado=True raiz=(Fraction(0, 1), Fraction(1, 1), Fraction(0, 1), Fraction(0, 1))
+mascaras cuadradas de ds: [0, 3, 5, 6, 9, 10, 12, 15] => rango relacion = 3  rd = 1
+
+Campo de descomposicion y grupo de Galois:
+  g_d(Z) = Z**8 + 8*Z**6 + 20*Z**4 + 16*Z**2 + 2  irreducible = True
+  minpoly(beta=zeta32-zeta32^-1) = y**8 + 8*y**6 + 20*y**4 + 16*y**2 + 2  igual a g_d: True
+  f irreducible; las 4 raices +-a1,+-a3 estan en K=Q(a1) => K cuerpo
+  de descomposicion de f, [K:Q]=4; disc=2048 no cuadrado => Gal(K/Q)=C4
+  beta mod Phi32 = zs**15 + zs
+  g_d(beta) mod Phi32 = 0
+  g_d(beta)=0 mod Phi32: True
+  estabilizador de beta en (Z/32)^x = [1, 15]
+  (Z/32)^x / {1,15}: orden = 8 ;
+  orden de cada clase (reps): [1, 2, 4, 8]  max orden = 8
+  coset de 5: orden = 8
+  => Gal(L/Q) = (Z/32Z)^x/{1,15} ≅ C8 (exponente 8).
+  Los otros grupos de orden 8 (D4, Q8, C4xC2) tienen exponente <= 4,
+  y Gal(L/Q) es abeliano => C8. NO D4, NO Q8, NO C4xC2.
+  K=Q(alpha1): [K:Q]=4, disc no cuadrado => Gal(K/Q)=C4; [L:K]=2.
+  Extension 1→C2→C8→C4→1: no escindida (C8 no contiene subgrupo
+  orden 4 que proyecte isomorfo a C4). Clase != 0 en H^2(C4,F2)≅Z/2.
+
+==============================================================================
+3. DIAGONAL EN d=4: filtro de signos + ecuacion de norma
+==============================================================================
+alpha1=sqrt(2+sqrt2) ~ 1.847759065; alpha3=sqrt(2-sqrt2) ~ 0.765366865
+Raices (orden alpha1,-alpha1,alpha3,-alpha3) con signos: +,-,+,-
+Condicion sgn(alpha_i - 4l) = sgn(alpha_i) para todo i:
+  equivale a  -alpha3 < 4l < alpha3  (~ |4l| < 0.765366865)
+  es decir    |l| < alpha3/4 ~ 0.191341716
+Barrido previo l = k/2, k=1..40 => 4l = 2k >= 2 > alpha1 > alpha3:
+  => d_i = alpha_i - 4l < 0 para las 4 raices en los 40 puntos.
+  => signo imposible; no era obstruccion aritmetica profunda.
+
+Ecuacion de norma: N(u1)=2; N(d1)=f(4l); (-1)^4 f(4l)/2 = y^2.
+Racionales hallados con denominador(l)<=24 en el intervalo de signo:
+  l=0  4l=0  y=1  y^2=1
+  l=-1/7  4l=-4/7  y=31/49  y^2=961/2401
+  l=1/7  4l=4/7  y=31/49  y^2=961/2401
+  (l=0 es trivial/degenerado; unicos no nulos: l=+-1/7)
+Control extendido denominador(l)<=200: [Fraction(-1, 7), Fraction(0, 1), Fraction(1, 7)] (mismos 3 puntos)
+
+Test exacto de cuadrado en K para los candidatos no nulos:
+  l=1/7: sign leg OK; d_i*u_i cuadrado? [False, False, False, False]
+    ru=3 rv=1 rd=3 dim(U+D)=4 dim(D∩U)=2 dim(D∩V)=1 M_U=[None, None, None, None]
+    todas las imagenes reales de d_i*u_i positivas: [True, True, True, True]
+    => norm/square OK pero NO es cuadrado en K (obstruccion en K×/K×2).
+  l=-1/7: sign leg OK; d_i*u_i cuadrado? [False, False, False, False]
+    ru=3 rv=1 rd=3 dim(U+D)=4 dim(D∩U)=2 dim(D∩V)=1 M_U=[None, None, None, None]
+    todas las imagenes reales de d_i*u_i positivas: [True, True, True, True]
+    => norm/square OK pero NO es cuadrado en K (obstruccion en K×/K×2).
+
+Conclusion: la diagonal en d=4 con C4 en la ventana de signo no
+aparece a altura bajas; el filtro de norma NO la mata (hay puntos
+l=+-1/7), pero falla el test exacto de cuadrado en K. El obstaculo
+es de clase K×/K×2, no de signo ni de norma.
+
+==============================================================================
+4. FRONTERA S3 Delta<0 y CAZA DE CUARTA ORBITA
+==============================================================================
+S3 Delta<0: f=x^3-8x-9, Delta=-139, ell=1
+  raices (complejas): [(3.278+0j), (-1.639+0.2432j), (-1.639-0.2432j)]
+  u_i cuadrados?  [(True, (Fraction(6, 1), Fraction(2, 1), Fraction(-1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))), (True, (Fraction(-2, 1), Fraction(-1, 1), Fraction(1, 2), Fraction(40, 139), Fraction(17, 139), Fraction(-15, 278))), (True, (Fraction(-2, 1), Fraction(-1, 1), Fraction(1, 2), Fraction(-40, 139), Fraction(-17, 139), Fraction(15, 278)))]
+  ru=0 rv=3 rd=3 dim(U+D)=3 dim(D∩U)=0 dim(D∩V)=3
+  coordenadas [d_i] en W (base D): [1, 2, 4]  binario(3): ['001', '010', '100']
+  rank M_W = 3  ; M en W = I3 (diagonal tipo O)
+  (u1=theta es cuadrado en K1: theta=(6+2theta-theta^2)^2; u_i=0 en K×/K×2)
+  P12 factor_list = (1, [(T**6 - 2*T**5 + 5*T**4 - 7*T**3 + 5*T**2 - 2*T + 1, 1), (T**6 + 2*T**5 + 5*T**4 + 7*T**3 + 5*T**2 + 2*T + 1, 1)])
+  R(T) = T**6 - 2*T**5 + 5*T**4 - 7*T**3 + 5*T**2 - 2*T + 1
+  R(-T) = T**6 + 2*T**5 + 5*T**4 + 7*T**3 + 5*T**2 + 2*T + 1  == factor 2: True
+  => factores R(T), R(-T) de grado 6 cada uno (tipo O, no Q1(T^2))
+  g_d = Z**6 + 12*Z**4 + 40*Z**2 + 23  irreducible = True  |Gal(g_d)| = 48  (ley 6*2^3=48)
+
+--- Testigo cuarta orbita en S3: J3 - I3 (rango 2) ---
+  f=x^3-21x-2, Delta= 36936  ell=1/2
+  ru=3 rv=0 rd=2 dim(U+D)=3 dim(D∩U)=2 dim(D∩V)=0
+  M_U (mascaras 3 bits) = [6, 5, 3]  binario = ['110', '101', '011']
+  rank = 2  ; J3-I3 tiene filas 110,101,011 = [6,5,3]
+  g_d = Z**6 + 6*Z**4 - 9*Z**2 - 36  |Gal(g_d)| = 24  (ley 6*2^2=24)
+
+--- Testigo cuarta orbita en C3: I + sigma (rango 2, ru=3) ---
+  f=x^3+5x^2-8x+1, disc= 2401  ell=1/4
+  ru=3 rv=0 rd=2 dim(U+D)=3 dim(D∩U)=2 dim(D∩V)=0
+  M_U (mascaras 3 bits) = [5, 3, 6]  binario = ['101', '011', '110']
+  sigma = perm (123); S = [[0, 0, 1], [1, 0, 0], [0, 1, 0]]
+  I+sigma matrix = [[1, 0, 1], [1, 1, 0], [0, 1, 1]]  filas mascara = [5, 3, 6]
+  rank = 2  ; observado M = [5, 3, 6]
+  g_d = Z**6 + 8*Z**4 + 5*Z**2 - 1  |Gal(g_d)| = 12  (ley 3*2^2=12)
+
+==============================================================================
+RESUMEN H_HECKE_M v2.1
+==============================================================================
+1. S3 cruzada: no hay alarma algebraica; D ∩ U = 0, W=U⊕D (dim 6),
+   inclusion D↪W de rango 3 [0|I3]. End_{F2[S3]}(F2^3) dim 2.
+   C3 diagonal: ru=2, M=[1,2,3]=01,10,11 confirmado.
+2. C4 ell=1/2: rd=1, Gal(g_d)=C8 (no D4/Q8/C4xC2), cociclo != 0.
+3. d=4 diagonal: filtro de signos |4l|<alpha3; norma da l=+-1/7,
+   pero d_i*u_i no es cuadrado en K (obstruccion de clase).
+4. S3 Delta<0: ru=0, W=D, M=I3 diagonal tipo O (P=R(T)R(-T));
+   cuarta orbita: S3 J3-I3 en f=x^3-21x-2,l=1/2;
+   C3 I+sigma en f=x^3+5x^2-8x+1,l=1/4.

@@ -1,0 +1,43 @@
+=== H_ZK_114: barcode de torsion exacto ===
+
+--- A1: M(Z/4,1) v M(Z/4,1)  [Z/4 + Z/4] ---
+p=2, exponentes=[2, 2], libres b=0
+r=0..5 : k(r)= [0, 2, 4, 4, 4, 4]
+Delta k(r)=k(r)-k(r-1) (r=1..5): [2, 2, 0, 0, 0]
+multiplicidades #{a_i=r} = Delta(r)-Delta(r+1): [0, 2, 0, 0]
+
+--- A2: M(Z/2,1) v M(Z/8,1)  [Z/2 + Z/8] ---
+p=2, exponentes=[1, 3], libres b=0
+r=0..5 : k(r)= [0, 2, 3, 4, 4, 4]
+Delta k(r)=k(r)-k(r-1) (r=1..5): [2, 1, 1, 0, 0]
+multiplicidades #{a_i=r} = Delta(r)-Delta(r+1): [1, 0, 1, 0]
+
+Contraste falsador: Delta k [2,2,0] (paginas {2,2}) vs [2,1,1] (paginas {1,3}).
+
+--- A3: M(Z,1) v M(Z/4,1)  [Z libre + Z/4] ---
+p=2, exponentes=[2], libres b=1
+r=0..6 : k(r)= [0, 2, 4, 5, 6, 7, 8]
+Delta k(r)=k(r)-k(r-1) (r=1..6): [2, 2, 1, 1, 1, 1]
+Delta k - b (aisla torsion): [1, 1, 0, 0, 0, 0]
+multiplicidades #{a_i=r} = Delta(r)-Delta(r+1): [0, 1, 0, 0, 0]
+
+=> b=1 anade +1 a cada Delta k(r); al restar b se recupera {a_i}={2}.
+
+--- Fixture H1=0, H0=Z/p^c (contaminacion Tor_1) ---
+r=1: |ker(p^2: Z/2^1 -> Z/2^1)| = 2 ; log_p = 1 ; min(c,r) = 1
+r=2: |ker(p^2: Z/2^2 -> Z/2^2)| = 4 ; log_p = 2 ; min(c,r) = 2
+r=3: |ker(p^2: Z/2^3 -> Z/2^3)| = 4 ; log_p = 2 ; min(c,r) = 2
+r=4: |ker(p^2: Z/2^4 -> Z/2^4)| = 4 ; log_p = 2 ; min(c,r) = 2
+r=5: |ker(p^2: Z/2^5 -> Z/2^5)| = 4 ; log_p = 2 ; min(c,r) = 2
+k(r) = [0, 1, 2, 2, 2, 2] ; Delta k = [1, 1, 0, 0, 0]
+=> k(r)=min(c,r) aunque H_1(Z)=0: el perfil fabrica una torsion falsa en H_1
+   si no se controla Tor_1(H_0(C), Z/p^r) = Z/p^{min(c,r)}.
+
+--- Verificacion de la ley exacta k(r)=b*r+sum min(a_i,r)+sum min(e_j,r) ---
+OK: ley exacta confirmada en todos los fixtures.
+Nota: si H_0(C) es libre de torsion p, sum min(e_j,r)=0 y queda
+      k(r)=b*r+sum min(a_i,r),  Delta k(r)=b+#{i:a_i>=r}.
+      Con H_0 con torsion p hay que restar la contribucion Tor_1(H_0,Z/p^r).
+      Se elimina la frase antigua '(1,1,1,1) vs (1,2,1,0)': los vectores correctos son
+      Delta k = [2,2,0] para {4,4} y [2,1,1] para {2,8};
+      multiplicidades exactas n_r = Delta k(r) - Delta k(r+1).

@@ -1,0 +1,7 @@
+verificador sympy Paso 10: ley de dos caracteres
+ventana: a in [-10,10], c in [-15,15], P irreducible
+total: 557
+pares (prediccion, real): {('D4', 'D4'): 512, ('V4', 'V4'): 43, ('C4', 'C4'): 2}
+discrepancias: 0
+casos C4 reales: [(-5, 5, 5, 125), (5, 5, 5, 125)]
+VEREDICTO: OK

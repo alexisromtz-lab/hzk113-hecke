@@ -1,0 +1,207 @@
+==============================================================================
+SECCION A - V de la octica par: g(Y)=Y^4-23Y^2+107=f(Y^2)
+==============================================================================
+g(Y) = Y^4 - 23 Y^2 + 107 = f(Y^2), f(u) = u^2 - 23 u + 107
+disc(f) = 23^2-4*107 = 101; K_f = Q(sqrt(101))
+u1 = 23/2+1/2*sqrt(101), u2 = 23/2-1/2*sqrt(101)
+D1 = u1-20 = -17/2+1/2*sqrt(101)  (Norm=47)
+D2 = u2-20 = -17/2-1/2*sqrt(101)  (Norm=47)
+D1*D2 = 47; f(20) = 47
+
+1. D1 en <u1,u2> modulo cuadrados (criterio para sqrt(D1) en K_g):
+  D1 * u1^0 * u2^0 = -17/2+1/2*sqrt(101)      Norm=47       cuadrado_Kf=False
+  D1 * u1^0 * u2^1 = -123+10*sqrt(101)        Norm=5029     cuadrado_Kf=False
+  D1 * u1^1 * u2^0 = -145/2+3/2*sqrt(101)     Norm=5029     cuadrado_Kf=False
+  D1 * u1^1 * u2^1 = -1819/2+107/2*sqrt(101)  Norm=538103   cuadrado_Kf=False
+  => ninguno es cuadrado: D1 no esta en <u1,u2>(K_f^x)^2
+  => sqrt(D1) NO pertenece a K_g = K_f(sqrt(u1),sqrt(u2)); V != 0
+
+2. Independencia de D1 y D2 sobre K_g (via 47 = D1*D2):
+  47 en <u1,u2>?       False  (bits que funcionan: [] )
+  47 en <u1,u2,D1>?    False  (bits que funcionan: [] )
+  => 47 no es cuadrado en K_g y D2 no cae en <u1,u2,D1>.
+  => D1, D2 son independientes en K_f^x / <u1,u2>: |V|=4, |Gal(P_8)|=32.
+  V = span{(1,0,1,0),(0,1,0,1)} = {0000,1010,0101,1111}:
+  cambios de signo por pares conjugados (Y=+-sqrt(u1) juntos, idem u2).
+
+3. Lector independiente SymPy (factor_list sobre Q(sqrt(101))):
+  X^2 - (-17/2+1/2*sqrt(101)) sobre K_f -> grados [2] (cuadrado=False)
+  X^2 - (-123+10*sqrt(101)) sobre K_f -> grados [2] (cuadrado=False)
+  X^2 - (-145/2+3/2*sqrt(101)) sobre K_f -> grados [2] (cuadrado=False)
+  X^2 - (-1819/2+107/2*sqrt(101)) sobre K_f -> grados [2] (cuadrado=False)
+  control (1+sqrt(101))^2 -> grados [1, 1] (debe contener 1)
+
+4. Chebotarev de P_8(T) sobre primos q<=20000:
+  P_8(T) asc = [1, 0, -3, 0, 27, 0, -75, 0, 625]
+  primos squarefree usados: 2257
+  observado: {'4^2': 840, '2^4': 920, '1^4*2^2': 433, '1^8': 64}
+  frecuencias: {'1^4*2^2': 0.1918, '1^8': 0.0284, '2^4': 0.4076, '4^2': 0.3722}
+  modelo V=0, D4, orden 8        : {'1^4*2^2': 0.25, '1^8': 0.125, '2^4': 0.375, '4^2': 0.25}  chi2=340.34
+  modelo V=C2, orden 16          : {'1^4*2^2': 0.125, '1^8': 0.0625, '2^4': 0.5625, '4^2': 0.25}  chi2=353.79
+  modelo V=V4, orden 32          : {'1^4*2^2': 0.1875, '1^8': 0.0312, '2^4': 0.4062, '4^2': 0.375}  chi2=0.89
+  => el modelo V=0 (8) y el C2 (16) quedan rechazados; V=V4 (32) ajusta.
+  Conclusion A: Gal(P_8) tiene orden 32; V=V4, no C2/16.
+
+==============================================================================
+SECCION B - Testigo gemelo N=-256 (d=3)
+==============================================================================
+  sweep_23_2->3    d=3 N=-256 g=[-8, -12, 2, 1] tipos=4 min_subgrupo=<1>/12
+  a_encadenadas    d=3 N=-256 g=[-8, -16, 0, 1] tipos=6 min_subgrupo=full/48
+  => misma d=3 y misma norma N=-256; el perfil separa orden 12 de 48
+     (factor 4 en el orden del grupo). La norma escalar no decide.
+
+==============================================================================
+SECCION C - C4 de Pell: admisibilidad Weil sobre F_5
+==============================================================================
+cota Weil para raices y_i de g(Y)=Y^2+aY+c: |y_i| <= 2*sqrt(5) = 4.4721
+       (a,c)  delta  [d]       N  [N]  Gal           raices y1,y2  Weil
+   (-15, 49)     29   29     261   29    4     10.193,     4.807   False
+  (-30, 184)    164   41   23616   41    4     21.403,     8.597   False
+      (5, 5)      5    5     125    5    4     -1.382,    -3.618    True
+     (-5, 5)      5    5     125    5    4      3.618,     1.382    True
+  => solo (5,5) y (-5,5) son admisibles como factor de Frobenius sobre F5.
+     (-15,49) y (-30,184) son C4 formales de Q[T] pero NO realizables
+     en una curva sobre F5 (y_i fuera de [-2sqrt5,2sqrt5]).
+
+==============================================================================
+SECCION D - C4 liso realizado: testigos H1 y H2 (+ otros 6)
+==============================================================================
+Base c_ciclo (4 cruces): [1, 2, 1, 0, 0, 0, 2, 1, 1, 0, 0, 2, 1, 0, 0, 2, 0, 0, 1, 1, 2, 2, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+H1 difiere de c_ciclo en [(2, 1, 2), (18, 1, 3)]
+  aristas soporte: [(0, 1), (0, 2), (1, 2), (3, 4)] componentes: [3, 2]
+
+H2 difiere de c_ciclo en [(7, 1, 2), (20, 2, 1)]
+  aristas soporte: [(0, 1), (0, 2), (1, 2), (3, 4)] componentes: [3, 2]
+
+------------------------------------------------------------------------------
+TESTIGO H1: params = [1, 2, 2, 0, 0, 0, 2, 1, 1, 0, 0, 2, 1, 0, 0, 2, 0, 0, 3, 1, 2, 2, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+------------------------------------------------------------------------------
+  Buchberger: len(G)=24, pasos S=11, potencias={0: 5, 1: 5, 2: 5, 3: 5, 4: 5}
+  N_1..N_5 = [4, 42, 160, 642, 3024] | F5 enum=4 OK
+  F25: |C|=42, singulares=0
+  P_1(T) asc = [1, -2, 10, -6, 30, 10, 150, -150, 1250, -1250, 3125]
+  R(Y) = [-30, 5, 34, -15, -2, 1]
+  factors R = [[5, -5, 1], [-6, -5, 3, 1]]
+  grados P1 = [4, 6]
+    deg 4: [1, -5, 15, -25, 25]  [cert mod:2] | a=-5 c=5 delta=5 N=125 [5]=[5] tipo=C4 Gal_sympy=4
+    deg 6: [1, 3, 10, 24, 50, 75, 125]  [cert mod:17]
+  RH: deg_sf=5, reales=5, en [0,20]=5
+
+------------------------------------------------------------------------------
+TESTIGO H2: params = [1, 2, 1, 0, 0, 0, 2, 2, 1, 0, 0, 2, 1, 0, 0, 2, 0, 0, 1, 1, 1, 2, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+------------------------------------------------------------------------------
+  Buchberger: len(G)=23, pasos S=10, potencias={0: 5, 1: 5, 2: 5, 3: 5, 4: 5}
+  N_1..N_5 = [12, 50, 96, 658, 3092] | F5 enum=12 OK
+  F25: |C|=50, singulares=0
+  P_1(T) asc = [1, 6, 30, 98, 290, 670, 1450, 2450, 3750, 3750, 3125]
+  R(Y) = [-10, -35, -22, 5, 6, 1]
+  factors R = [[-2, 1], [1, 3, 1], [5, 5, 1]]
+  grados P1 = [2, 4, 4]
+    deg 2: [1, -2, 5]  [cert mod:3]
+    deg 4: [1, 3, 11, 15, 25]  [cert mod:2] | a=3 c=1 delta=5 N=261 [5]=[29] tipo=D4 Gal_sympy=8
+    deg 4: [1, 5, 15, 25, 25]  [cert mod:2] | a=5 c=5 delta=5 N=125 [5]=[5] tipo=C4 Gal_sympy=4
+  RH: deg_sf=5, reales=5, en [0,20]=5
+
+------------------------------------------------------------------------------
+TESTIGO R3: params = [1, 4, 4, 0, 0, 0, 4, 2, 3, 0, 0, 4, 4, 0, 0, 3, 0, 0, 2, 4, 2, 1, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+------------------------------------------------------------------------------
+  Buchberger: len(G)=25, pasos S=12, potencias={0: 4, 1: 5, 2: 5, 3: 5, 4: 5}
+  N_1..N_5 = [2, 46, 152, 682, 3052] | F5 enum=2 OK
+  F25: |C|=46, singulares=0
+  P_1(T) asc = [1, -4, 18, -42, 120, -230, 600, -1050, 2250, -2500, 3125]
+  R(Y) = [-10, -25, 38, -7, -4, 1]
+  factors R = [[5, -5, 1], [-2, -7, 1, 1]]
+  grados P1 = [4, 6]
+    deg 4: [1, -5, 15, -25, 25]  [cert mod:2] | a=-5 c=5 delta=5 N=125 [5]=[5] tipo=C4 Gal_sympy=4
+    deg 6: [1, 1, 8, 8, 40, 25, 125]  [cert mod:29]
+  RH: deg_sf=5, reales=5, en [0,20]=5
+
+------------------------------------------------------------------------------
+TESTIGO R4: params = [1, 3, 3, 0, 0, 0, 2, 3, 4, 0, 0, 1, 3, 0, 0, 3, 0, 0, 4, 1, 4, 3, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+------------------------------------------------------------------------------
+  Buchberger: len(G)=27, pasos S=14, potencias={0: 5, 1: 5, 2: 5, 3: 5, 4: 5}
+  N_1..N_5 = [2, 42, 122, 738, 3352] | F5 enum=2 OK
+  F25: |C|=42, singulares=0
+  P_1(T) asc = [1, -4, 16, -44, 140, -310, 700, -1100, 2000, -2500, 3125]
+  R(Y) = [-70, 25, 36, -9, -4, 1]
+  factors R = [[2, 1], [-7, -1, 1], [5, -5, 1]]
+  grados P1 = [2, 4, 4]
+    deg 2: [1, 2, 5]  [cert mod:3]
+    deg 4: [1, -5, 15, -25, 25]  [cert mod:2] | a=-5 c=5 delta=5 N=125 [5]=[5] tipo=C4 Gal_sympy=4
+    deg 4: [1, -1, 3, -5, 25]  [cert mod:2] | a=-1 c=-7 delta=29 N=149 [29]=[149] tipo=D4 Gal_sympy=8
+  RH: deg_sf=5, reales=5, en [0,20]=5
+
+------------------------------------------------------------------------------
+TESTIGO R5: params = [4, 4, 2, 0, 0, 0, 4, 3, 4, 0, 0, 2, 1, 0, 0, 1, 0, 0, 4, 3, 1, 3, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+------------------------------------------------------------------------------
+  Buchberger: len(G)=26, pasos S=13, potencias={0: 4, 1: 5, 2: 5, 3: 5, 4: 5}
+  N_1..N_5 = [16, 42, 100, 578, 3156] | F5 enum=16 OK
+  F25: |C|=42, singulares=0
+  P_1(T) asc = [1, 10, 58, 238, 750, 1870, 3750, 5950, 7250, 6250, 3125]
+  R(Y) = [-10, 5, 38, 33, 10, 1]
+  factors R = [[5, 5, 1], [-2, 3, 5, 1]]
+  grados P1 = [4, 6]
+    deg 4: [1, 5, 15, 25, 25]  [cert mod:2] | a=5 c=5 delta=5 N=125 [5]=[5] tipo=C4 Gal_sympy=4
+    deg 6: [1, 5, 18, 48, 90, 125, 125]  [cert mod:3]
+  RH: deg_sf=5, reales=5, en [0,20]=5
+
+------------------------------------------------------------------------------
+TESTIGO R6: params = [2, 2, 2, 0, 0, 0, 4, 3, 3, 0, 0, 4, 4, 0, 0, 4, 0, 0, 1, 3, 4, 2, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+------------------------------------------------------------------------------
+  Buchberger: len(G)=27, pasos S=14, potencias={0: 5, 1: 5, 2: 5, 3: 5, 4: 5}
+  N_1..N_5 = [2, 30, 104, 714, 3172] | F5 enum=2 OK
+  F25: |C|=30, singulares=0
+  P_1(T) asc = [1, -4, 10, -26, 80, -190, 400, -650, 1250, -2500, 3125]
+  R(Y) = [-130, 55, 54, -15, -4, 1]
+  factors R = [[2, 1], [-13, -1, 1], [5, -5, 1]]
+  grados P1 = [2, 4, 4]
+    deg 2: [1, 2, 5]  [cert mod:3]
+    deg 4: [1, -5, 15, -25, 25]  [cert mod:2] | a=-5 c=5 delta=5 N=125 [5]=[5] tipo=C4 Gal_sympy=4
+    deg 4: [1, -1, -3, -5, 25]  [cert mod:2] | a=-1 c=-13 delta=53 N=29 [53]=[29] tipo=D4 Gal_sympy=8
+  RH: deg_sf=5, reales=5, en [0,20]=5
+
+------------------------------------------------------------------------------
+TESTIGO R7: params = [1, 4, 3, 0, 0, 0, 3, 4, 2, 0, 0, 3, 4, 0, 0, 2, 0, 0, 2, 4, 4, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+------------------------------------------------------------------------------
+  Buchberger: len(G)=24, pasos S=11, potencias={0: 5, 1: 5, 2: 5, 3: 5, 4: 5}
+  N_1..N_5 = [2, 34, 170, 658, 3172] | F5 enum=2 OK
+  F25: |C|=34, singulares=0
+  P_1(T) asc = [1, -4, 12, -12, 0, 70, 0, -300, 1500, -2500, 3125]
+  R(Y) = [-10, -55, 68, -13, -4, 1]
+  factors R = [[5, -5, 1], [-2, -13, 1, 1]]
+  grados P1 = [4, 6]
+    deg 4: [1, -5, 15, -25, 25]  [cert mod:2] | a=-5 c=5 delta=5 N=125 [5]=[5] tipo=C4 Gal_sympy=4
+    deg 6: [1, 1, 2, 8, 10, 25, 125]  [cert mod:17]
+  RH: deg_sf=5, reales=5, en [0,20]=5
+
+------------------------------------------------------------------------------
+TESTIGO R8: params = [4, 1, 3, 0, 0, 0, 2, 3, 3, 0, 0, 2, 2, 0, 0, 1, 0, 0, 4, 3, 2, 4, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+------------------------------------------------------------------------------
+  Buchberger: len(G)=26, pasos S=13, potencias={0: 5, 1: 5, 2: 5, 3: 5, 4: 5}
+  N_1..N_5 = [2, 42, 182, 658, 2852] | F5 enum=2 OK
+  F25: |C|=42, singulares=0
+  P_1(T) asc = [1, -4, 16, -24, 40, -10, 200, -600, 2000, -2500, 3125]
+  R(Y) = [30, -75, 56, -9, -4, 1]
+  factors R = [[-2, 1], [-3, 3, 1], [5, -5, 1]]
+  grados P1 = [2, 4, 4]
+    deg 2: [1, -2, 5]  [cert mod:3]
+    deg 4: [1, -5, 15, -25, 25]  [cert mod:2] | a=-5 c=5 delta=5 N=125 [5]=[5] tipo=C4 Gal_sympy=4
+    deg 4: [1, 3, 7, 15, 25]  [cert mod:2] | a=3 c=-3 delta=21 N=109 [21]=[109] tipo=D4 Gal_sympy=8
+  RH: deg_sf=5, reales=5, en [0,20]=5
+
+==============================================================================
+RESUMEN PASO 14
+==============================================================================
+1. V de la octica par: D1,D2 independientes sobre K_g -> |V|=4 (V4),
+   |Gal(P_8)|=32 (no C2/16). Chebotarev 2257 primos: chi2(V4)=0.89
+   frente a chi2(D4/8)=340 y chi2(D4xC2/16)=354.
+2. Testigo gemelo N=-256: sweep_23_2->3 orden 12 vs a_encadenadas orden 48.
+3. C4 de Pell: solo (5,5),(-5,5) admisibles por Weil sobre F5;
+   (-15,49),(-30,184) violan |y_i|<=2sqrt(5).
+4. C4 liso realizado: H1=[1,-5,15,-25,25] (a,c)=(-5,5), grados [4,6];
+   H2=[1,5,15,25,25] (a,c)=(5,5), grados [2,4,4]. Ambos a Hamming 2
+   de c_ciclo, lisos por Buchberger, RH exacta y factorizacion certificada.
+   Otros 6 testigos verificados: R3..R8.
+
+PASO 14 COMPLETO.

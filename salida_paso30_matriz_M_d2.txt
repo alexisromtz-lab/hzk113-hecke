@@ -1,0 +1,5 @@
+diagonal (20,-80,5): D=720 ru=2 rd=2 M=[1, 2] esperado=[[1, 0], [0, 1]]
+diagonal (-22,5,5): D=464 ru=2 rd=2 M=[1, 2] esperado=[[1, 0], [0, 1]]
+cruzada (-24,2,5): D=568 ru=2 rd=2 M=[2, 1] esperado=[[0, 1], [1, 0]]
+cruzada (-12,8,5): D=112 ru=2 rd=2 M=[2, 1] esperado=[[0, 1], [1, 0]]
+central (-20,-16,5): D=464 ru=2 rd=1 M=[3, 3] esperado=[[1, 1], [1, 1]]

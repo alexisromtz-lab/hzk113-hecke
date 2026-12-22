@@ -1,0 +1,541 @@
+PASO 11 HZK_113 — barrido, C4/Pell, W(C_d) e incidencia
+
+=== SECCION B: censo C4 / Pell ===
+==============================================================================
+SECCION B — censo C4 en el espacio de cuarticos (Pell)
+==============================================================================
+ventana a,c in [-200,200]: 18 casos C4 certificados
+clases: {5: 12, 41: 2, 29: 4}
+  divisibles por 5: 12
+  coprimas con 5: 6
+ejemplos:
+   {'a': -35, 'c': 155, 'delta': 605, 'N': 6125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': -30, 'c': 184, 'delta': 164, 'N': 23616, 'clase': 41, 'cert': 'mod:7'}
+   {'a': -20, 'c': 80, 'delta': 80, 'N': 2000, 'clase': 5, 'cert': 'mod:3'}
+   {'a': -15, 'c': -125, 'delta': 725, 'N': 6525, 'clase': 29, 'cert': 'mod:2'}
+   {'a': -15, 'c': -95, 'delta': 605, 'N': 1125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': -15, 'c': 49, 'delta': 29, 'N': 261, 'clase': 29, 'cert': 'mod:2'}
+   {'a': -15, 'c': 55, 'delta': 5, 'N': 1125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': -5, 'c': -145, 'delta': 605, 'N': 15125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': -5, 'c': 5, 'delta': 5, 'N': 125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 5, 'c': -145, 'delta': 605, 'N': 15125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 5, 'c': 5, 'delta': 5, 'N': 125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 15, 'c': -125, 'delta': 725, 'N': 6525, 'clase': 29, 'cert': 'mod:2'}
+   {'a': 15, 'c': -95, 'delta': 605, 'N': 1125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 15, 'c': 49, 'delta': 29, 'N': 261, 'clase': 29, 'cert': 'mod:2'}
+   {'a': 15, 'c': 55, 'delta': 5, 'N': 1125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 20, 'c': 80, 'delta': 80, 'N': 2000, 'clase': 5, 'cert': 'mod:3'}
+   {'a': 30, 'c': 184, 'delta': 164, 'N': 23616, 'clase': 41, 'cert': 'mod:7'}
+   {'a': 35, 'c': 155, 'delta': 605, 'N': 6125, 'clase': 5, 'cert': 'mod:2'}
+
+Rama minimal s=5 (N=25*delta):
+   {'a': -20, 'c': 80, 'delta': 80, 'N': 2000, 'clase': 5, 'cert': 'mod:3'}
+   {'a': -5, 'c': -145, 'delta': 605, 'N': 15125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': -5, 'c': 5, 'delta': 5, 'N': 125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 5, 'c': -145, 'delta': 605, 'N': 15125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 5, 'c': 5, 'delta': 5, 'N': 125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 20, 'c': 80, 'delta': 80, 'N': 2000, 'clase': 5, 'cert': 'mod:3'}
+
+Lectura: la rama con [N]=5 es la solucion minima de una ecuacion de Pell;
+el estrato C4 no esta confinado a 5: aparecen clases coprimas (29, 41, ...).
+
+=== SECCION C: diccionario Y y W(C_d), con factores del barrido ===
+==============================================================================
+SECCION C — diccionario Y y ubicacion en W(C_d)
+==============================================================================
+
+------------------------------------------------------------------------------
+factor grado 6 en ['sweep_20_3->4']
+  G(T) = [1, -3, 9, -18, 45, -75, 125]
+  g(Y) = [12, -6, -3, 1]
+  g factoriza en grados [3] | Gal(g) orden 6
+  perfil mod q<=100: {'1^2*2^2': 5, '3^2': 3, '2^3': 3, '1^2*4': 5, '6': 4, '2*4': 1}
+  21 primos squarefree, 6 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=   6 contiene_observado=False
+    <1>   |V|= 2 orden=  12 contiene_observado=False
+    sum0  |V|= 4 orden=  24 contiene_observado=False
+    full  |V|= 8 orden=  48 contiene_observado=True
+  => subgrupo minimo compatible: full orden 48 dentro de W(C_3) (orden 48)
+
+------------------------------------------------------------------------------
+factor grado 6 en ['C']
+  G(T) = [1, -2, 1, -2, 5, -50, 125]
+  g(Y) = [18, -14, -2, 1]
+  g factoriza en grados [3] | Gal(g) orden 6
+  perfil mod q<=100: {'3^2': 5, '2^3': 5, '1^2*4': 3, '2*4': 2, '1^2*2^2': 1, '6': 4, '1^4*2': 1}
+  21 primos squarefree, 7 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=   6 contiene_observado=False
+    <1>   |V|= 2 orden=  12 contiene_observado=False
+    sum0  |V|= 4 orden=  24 contiene_observado=False
+    full  |V|= 8 orden=  48 contiene_observado=True
+  => subgrupo minimo compatible: full orden 48 dentro de W(C_3) (orden 48)
+
+------------------------------------------------------------------------------
+factor grado 6 en ['a_encadenadas']
+  G(T) = [1, 0, -1, -8, -5, 0, 125]
+  g(Y) = [-8, -16, 0, 1]
+  g factoriza en grados [3] | Gal(g) orden 6
+  perfil mod q<=100: {'6': 6, '1^2*4': 5, '2*4': 3, '3^2': 3, '1^2*2^2': 4, '2^3': 2}
+  23 primos squarefree, 6 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=   6 contiene_observado=False
+    <1>   |V|= 2 orden=  12 contiene_observado=False
+    sum0  |V|= 4 orden=  24 contiene_observado=False
+    full  |V|= 8 orden=  48 contiene_observado=True
+  => subgrupo minimo compatible: full orden 48 dentro de W(C_3) (orden 48)
+
+------------------------------------------------------------------------------
+factor grado 6 en ['c_ciclo']
+  G(T) = [1, 1, 3, 6, 15, 25, 125]
+  g(Y) = [-4, -12, 1, 1]
+  g factoriza en grados [3] | Gal(g) orden 6
+  perfil mod q<=100: {'6': 4, '1^2*4': 5, '3^2': 4, '2*4': 3, '2^3': 2, '1^6': 1, '1^2*2^2': 2}
+  21 primos squarefree, 7 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=   6 contiene_observado=False
+    <1>   |V|= 2 orden=  12 contiene_observado=False
+    sum0  |V|= 4 orden=  24 contiene_observado=False
+    full  |V|= 8 orden=  48 contiene_observado=True
+  => subgrupo minimo compatible: full orden 48 dentro de W(C_3) (orden 48)
+
+------------------------------------------------------------------------------
+factor grado 6 en ['sweep_22_4->2']
+  G(T) = [1, 2, -1, -8, -5, 50, 125]
+  g(Y) = [-28, -16, 2, 1]
+  g factoriza en grados [3] | Gal(g) orden 6
+  perfil mod q<=100: {'3^2': 3, '1^2*4': 4, '6': 3, '1^2*2^2': 8, '2^3': 3, '1^4*2': 1}
+  22 primos squarefree, 6 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=   6 contiene_observado=False
+    <1>   |V|= 2 orden=  12 contiene_observado=False
+    sum0  |V|= 4 orden=  24 contiene_observado=False
+    full  |V|= 8 orden=  48 contiene_observado=True
+  => subgrupo minimo compatible: full orden 48 dentro de W(C_3) (orden 48)
+
+------------------------------------------------------------------------------
+factor grado 6 en ['sweep_23_2->3']
+  G(T) = [1, 2, 3, 12, 15, 50, 125]
+  g(Y) = [-8, -12, 2, 1]
+  g factoriza en grados [3] | Gal(g) orden 6
+  perfil mod q<=100: {'6': 6, '1^2*2^2': 6, '2^3': 7, '3^2': 3}
+  22 primos squarefree, 4 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=   6 contiene_observado=False
+    <1>   |V|= 2 orden=  12 contiene_observado=True
+    sum0  |V|= 4 orden=  24 contiene_observado=False
+    full  |V|= 8 orden=  48 contiene_observado=True
+  => subgrupo minimo compatible: <1> orden 12 dentro de W(C_3) (orden 48)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_15_4->2', 'sweep_15_4->3', 'sweep_19_4->2']
+  G(T) = [1, -5, 17, -52, 138, -260, 425, -625, 625]
+  g(Y) = [18, 23, -3, -5, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'1^2*6': 2, '2*6': 1, '1^2*3^2': 3, '4^2': 4, '2^2*4': 1, '1^2*2*4': 2, '2^4': 1, '2*3^2': 3, '1^2*2^3': 1, '8': 4}
+  22 primos squarefree, 10 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_19_4->1', 'sweep_6_3->1']
+  G(T) = [1, -5, 19, -54, 138, -270, 475, -625, 625]
+  g(Y) = [-2, 21, -1, -5, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'2*6': 2, '1^2*3^2': 1, '2^2*4': 4, '2*3^2': 2, '1^4*4': 2, '8': 4, '1^2*6': 2, '1^2*2*4': 2, '4^2': 2, '1^4*2^2': 1}
+  22 primos squarefree, 10 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['A']
+  G(T) = [1, -4, 9, -24, 68, -120, 225, -500, 625]
+  g(Y) = [28, 36, -11, -4, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'8': 6, '2*6': 1, '4^2': 4, '1^2*2*4': 1, '1^2*3^2': 3, '1^2*6': 2, '2*3^2': 1, '2^4': 1, '2^2*4': 1}
+  20 primos squarefree, 9 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_0_3->2']
+  G(T) = [1, -3, 2, -7, 38, -35, 50, -375, 625]
+  g(Y) = [68, 38, -18, -3, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'4^2': 3, '8': 3, '2^2*4': 1, '2*3^2': 4, '1^2*3^2': 2, '1^2*6': 2, '1^2*2^3': 3, '2*6': 1, '1^4*2^2': 1, '1^4*4': 1, '2^4': 1}
+  22 primos squarefree, 11 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_6_3->4', 'sweep_7_2->4']
+  G(T) = [1, -3, 4, -5, 2, -25, 100, -375, 625]
+  g(Y) = [12, 40, -16, -3, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'1^2*6': 5, '4^2': 4, '2*3^2': 2, '2^4': 2, '2^2*4': 1, '1^4*4': 1, '8': 3, '1^2*2*4': 1, '1^4*2^2': 1, '1^2*2^3': 1}
+  21 primos squarefree, 10 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_8_4->3']
+  G(T) = [1, -3, 4, -5, 10, -25, 100, -375, 625]
+  g(Y) = [20, 40, -16, -3, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'2^4': 1, '1^2*6': 4, '2^2*4': 3, '1^2*3^2': 3, '4^2': 5, '2*3^2': 2, '1^2*2*4': 1, '8': 1, '1^2*2^3': 1}
+  21 primos squarefree, 9 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['B', 'b_arbol', 'base', 'sweep_15_4->1', 'sweep_18_4->1', 'sweep_9_1->4']
+  G(T) = [1, -3, 8, -21, 58, -105, 200, -375, 625]
+  g(Y) = [28, 24, -12, -3, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'4^2': 3, '1^2*2*4': 2, '8': 4, '1^2*6': 5, '2*3^2': 1, '2^4': 1, '1^2*3^2': 1, '2^2*4': 1, '1^4*4': 1, '2*6': 1}
+  20 primos squarefree, 10 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_9_1->2', 'sweep_9_1->3']
+  G(T) = [1, -3, 9, -16, 26, -80, 225, -375, 625]
+  g(Y) = [-14, 29, -11, -3, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'8': 4, '1^2*6': 1, '2^4': 1, '2*6': 4, '1^2*2^3': 3, '2^2*4': 3, '1^2*2*4': 1, '4^2': 2, '1^2*3^2': 1, '2*3^2': 1, '1^4*2^2': 2}
+  23 primos squarefree, 11 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_6_3->2']
+  G(T) = [1, -2, 5, -6, -4, -30, 125, -250, 625]
+  g(Y) = [-4, 24, -15, -2, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'4^2': 7, '2*6': 6, '1^2*3^2': 3, '1^4*2^2': 2, '2^4': 5}
+  23 primos squarefree, 5 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=True
+    sum0  |V|= 8 orden= 192 contiene_observado=True
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: <1> orden 48 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_0_3->1']
+  G(T) = [1, -2, 7, -20, 36, -100, 175, -250, 625]
+  g(Y) = [16, 10, -13, -2, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'4^2': 4, '8': 4, '1^2*2*4': 1, '2^2*4': 2, '1^2*2^3': 2, '2*6': 1, '2^4': 3, '1^4*4': 1, '1^2*6': 2, '2*3^2': 1}
+  21 primos squarefree, 10 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_20_3->1']
+  G(T) = [1, -1, 0, 3, -4, 15, 0, -125, 625]
+  g(Y) = [46, 18, -20, -1, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'8': 5, '1^2*3^2': 4, '1^2*2^3': 2, '2^4': 1, '1^2*6': 2, '1^2*2*4': 2, '2*6': 3, '4^2': 2, '2^2*4': 1, '2*3^2': 1}
+  23 primos squarefree, 10 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_1_4->1']
+  G(T) = [1, -1, 2, -7, -10, -35, 50, -125, 625]
+  g(Y) = [20, 8, -18, -1, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'2*3^2': 4, '8': 4, '1^2*3^2': 1, '2^4': 2, '4^2': 5, '1^2*2^3': 1, '2^2*4': 2, '1^2*6': 1, '1^4*2^2': 1}
+  21 primos squarefree, 9 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_2_2->1']
+  G(T) = [1, 0, 0, -8, 2, -40, 0, 0, 625]
+  g(Y) = [52, -8, -20, 0, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'8': 2, '1^2*2^3': 1, '4^2': 2, '1^2*6': 4, '2*3^2': 4, '1^2*3^2': 3, '1^2*2*4': 2, '2^2*4': 1}
+  19 primos squarefree, 8 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_1_4->2']
+  G(T) = [1, 0, 3, -4, 28, -20, 75, 0, 625]
+  g(Y) = [48, -4, -17, 0, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'1^2*2*4': 2, '1^2*3^2': 2, '4^2': 2, '8': 6, '1^2*6': 3, '1^4*4': 3, '2^2*4': 1, '2*6': 2, '2*3^2': 1, '2^4': 1}
+  23 primos squarefree, 10 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_23_2->4']
+  G(T) = [1, 0, 4, -12, 2, -60, 100, 0, 625]
+  g(Y) = [12, -12, -16, 0, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'8': 3, '4^2': 6, '2*3^2': 3, '1^2*6': 2, '1^4*4': 2, '1^2*3^2': 2, '2^4': 1, '1^2*2^3': 1}
+  20 primos squarefree, 8 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_2_2->3']
+  G(T) = [1, 0, 4, 4, 10, 20, 100, 0, 625]
+  g(Y) = [20, 4, -16, 0, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'8': 5, '2*3^2': 2, '4^2': 4, '2*6': 1, '1^2*3^2': 3, '2^2*4': 2, '1^2*2^3': 2, '1^2*6': 1, '1^2*2*4': 1}
+  21 primos squarefree, 9 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_22_4->1']
+  G(T) = [1, 0, 7, 6, 36, 30, 175, 0, 625]
+  g(Y) = [16, 6, -13, 0, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'8': 4, '1^2*2^3': 1, '2*3^2': 4, '1^2*3^2': 2, '2^2*4': 2, '4^2': 5, '1^4*4': 1, '2*6': 1}
+  20 primos squarefree, 8 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_7_2->1']
+  G(T) = [1, 1, 0, -1, 10, -5, 0, 125, 625]
+  g(Y) = [60, -16, -20, 1, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'1^2*3^2': 1, '1^2*2*4': 1, '8': 5, '2*6': 4, '4^2': 4, '1^2*6': 3, '2^2*4': 1, '2^4': 1, '2*3^2': 1, '1^4*4': 1}
+  22 primos squarefree, 10 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_21_2->3']
+  G(T) = [1, 1, 5, 12, 18, 60, 125, 125, 625]
+  g(Y) = [18, -3, -15, 1, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'2*3^2': 2, '4^2': 3, '8': 4, '2*6': 1, '1^2*3^2': 5, '2^4': 1, '2^2*4': 2, '1^2*2*4': 2, '1^2*2^3': 1, '1^2*6': 1}
+  22 primos squarefree, 10 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_8_4->2']
+  G(T) = [1, 1, 8, 23, 34, 115, 200, 125, 625]
+  g(Y) = [4, 8, -12, 1, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'8': 4, '2*6': 3, '1^2*2*4': 2, '4^2': 4, '1^2*3^2': 1, '2*3^2': 2, '1^4*4': 1, '1^4*2^2': 1, '1^2*6': 5}
+  23 primos squarefree, 9 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_23_2->1']
+  G(T) = [1, 2, 4, 10, 22, 50, 100, 250, 625]
+  g(Y) = [32, -20, -16, 2, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'8': 6, '1^2*3^2': 2, '1^2*6': 4, '2^4': 1, '2*6': 2, '1^2*2*4': 2, '4^2': 3, '2^2*4': 1}
+  21 primos squarefree, 8 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_18_4->2', 'sweep_18_4->3', 'sweep_20_3->2']
+  G(T) = [1, 2, 8, 12, 26, 60, 200, 250, 625]
+  g(Y) = [-4, -18, -12, 2, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'4^2': 5, '2*3^2': 3, '1^2*2^3': 3, '1^2*2*4': 2, '2^2*4': 3, '1^2*3^2': 1, '2^4': 1, '1^4*2^2': 1, '1^2*6': 2}
+  21 primos squarefree, 9 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=False
+    sum0  |V|= 8 orden= 192 contiene_observado=False
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: full orden 384 dentro de W(C_4) (orden 384)
+
+------------------------------------------------------------------------------
+factor grado 8 en ['sweep_21_2->1']
+  G(T) = [1, 4, 11, 28, 64, 140, 275, 500, 625]
+  g(Y) = [4, -32, -9, 4, 1]
+  Gal(g) orden (sympy, tercer lector): 24
+  perfil mod q<=100: {'4^2': 8, '2*6': 4, '1^2*3^2': 6, '1^4*2^2': 1, '2^4': 3}
+  22 primos squarefree, 5 tipos de ciclo
+  subespacios invariantes y tipos de ciclo:
+    0     |V|= 1 orden=  24 contiene_observado=False
+    <1>   |V|= 2 orden=  48 contiene_observado=True
+    sum0  |V|= 8 orden= 192 contiene_observado=True
+    full  |V|=16 orden= 384 contiene_observado=True
+  => subgrupo minimo compatible: <1> orden 48 dentro de W(C_4) (orden 384)
+
+=== SECCION A: resumen del barrido (solo lisas) ===
+==============================================================================
+SECCION A — resumen del barrido
+==============================================================================
+registros: 35 | validos: 35 | invalidos: 0
+patrones de grados: {(2, 8): 31, (2, 2, 6): 3, (2, 2, 2, 4): 1}
+miembros con C4: 0 | refutaciones de firma: 0
+P1 distintos en el barrido: 27
+  P1 repetido: [(15, 4, 2), (19, 4, 2), (15, 4, 3)]
+  P1 repetido: [(15, 4, 1), (18, 4, 1), (9, 1, 4)]
+  P1 repetido: [(6, 3, 4), (7, 2, 4)]
+  P1 repetido: [(9, 1, 2), (9, 1, 3)]
+  P1 repetido: [(18, 4, 2), (20, 3, 2), (18, 4, 3)]
+clases C4 en el barrido: {}
+  divisibles por 5: 0
+  coprimas con 5: 0
+
+=== SECCION D: complejo de incidencia extendido ===
+==============================================================================
+SECCION D — complejo de incidencia extendido
+==============================================================================
+
+==============================================================================
+Base Paso 10 (13 miembros)
+==============================================================================
+miembros: 13 | factores: 18 | rango: 10
+nulidad por filas (relaciones entre miembros): 3
+nulidad por columnas (relaciones entre factores): 8
+componentes conexas: 4
+  C1: 8 miembros, 13 factores -> ['A', 'C', 'U', 'V', 'a_disjuntas', 'a_encadenadas', 'd_1cruzado', 'falsadorB_v2']
+  C2: 1 miembros, 2 factores -> ['c_ciclo']
+  C3: 3 miembros, 2 factores -> ['B', 'b_arbol', 'base']
+  C4: 1 miembros, 1 factores -> ['paso5_final']
+factores compartidos por >=2 miembros:
+  deg 2: (1, -2, 5) -> ['a_disjuntas', 'a_encadenadas']
+  deg 2: (1, 0, 5) -> ['U', 'V', 'd_1cruzado', 'falsadorB_v2']
+  deg 2: (1, 1, 5) -> ['B', 'b_arbol', 'base']
+  deg 2: (1, 2, 5) -> ['A', 'C', 'd_1cruzado', 'falsadorB_v2']
+  deg 2: (1, 4, 5) -> ['a_encadenadas', 'd_1cruzado']
+  deg 4: (1, -2, 5, -10, 25) -> ['U', 'V']
+  deg 4: (1, 0, 2, 0, 25) -> ['U', 'V', 'd_1cruzado']
+  deg 8: (1, -3, 8, -21, 58, -105, 200, -375, 625) -> ['B', 'b_arbol', 'base']
+
+P1 nuevos anadidos: 26
+
+==============================================================================
+Extension con P1 nuevos del barrido
+==============================================================================
+miembros: 39 | factores: 46 | rango: 36
+nulidad por filas (relaciones entre miembros): 3
+nulidad por columnas (relaciones entre factores): 10
+componentes conexas: 5
+  C1: 1 miembros, 2 factores -> ['c_ciclo']
+  C2: 34 miembros, 38 factores -> ['A', 'B', 'C', 'U', 'V', 'a_disjuntas', 'a_encadenadas', 'b_arbol', 'base', 'd_1cruzado', 'falsadorB_v2', 'sweep_0', 'sweep_1', 'sweep_10', 'sweep_11', 'sweep_13', 'sweep_14', 'sweep_15', 'sweep_16', 'sweep_17', 'sweep_18', 'sweep_19', 'sweep_2', 'sweep_20', 'sweep_21', 'sweep_22', 'sweep_23', 'sweep_24', 'sweep_25', 'sweep_26', 'sweep_3', 'sweep_5', 'sweep_6', 'sweep_7']
+  C3: 1 miembros, 2 factores -> ['sweep_12']
+  C4: 2 miembros, 3 factores -> ['sweep_4', 'sweep_9']
+  C5: 1 miembros, 1 factores -> ['paso5_final']
+factores compartidos por >=2 miembros:
+  deg 2: (1, -3, 5) -> ['sweep_4', 'sweep_9']
+  deg 2: (1, -2, 5) -> ['a_disjuntas', 'a_encadenadas', 'sweep_14', 'sweep_2', 'sweep_5', 'sweep_7']
+  deg 2: (1, 0, 5) -> ['U', 'V', 'd_1cruzado', 'falsadorB_v2', 'sweep_14', 'sweep_16', 'sweep_21']
+  deg 2: (1, 1, 5) -> ['B', 'b_arbol', 'base', 'sweep_0', 'sweep_1', 'sweep_20', 'sweep_24', 'sweep_26']
+  deg 2: (1, 2, 5) -> ['A', 'C', 'd_1cruzado', 'falsadorB_v2', 'sweep_15', 'sweep_23', 'sweep_25', 'sweep_26']
+  deg 2: (1, 3, 5) -> ['sweep_10', 'sweep_11', 'sweep_13', 'sweep_17', 'sweep_18', 'sweep_24', 'sweep_3', 'sweep_6']
+  deg 2: (1, 4, 5) -> ['a_encadenadas', 'd_1cruzado', 'sweep_19', 'sweep_20', 'sweep_22', 'sweep_26']
+  deg 4: (1, -2, 5, -10, 25) -> ['U', 'V']
+  deg 4: (1, 0, 2, 0, 25) -> ['U', 'V', 'd_1cruzado']
+  deg 8: (1, -5, 19, -54, 138, -270, 475, -625, 625) -> ['sweep_0', 'sweep_6']
+  deg 8: (1, -3, 8, -21, 58, -105, 200, -375, 625) -> ['B', 'b_arbol', 'base']
+
+=== VERIFICADOR SYMPY ===
+verificador sympy Paso 11
+
+Sexticas (esperado W(C_3) = 48):
+  C              orden= 48 OK
+  a_encadenadas  orden= 48 OK
+  c_ciclo        orden= 48 OK
+
+Plegados g de las octicas (esperado S4 = 24):
+  A              orden= 24 OK
+  base           orden= 24 OK
+
+Casos C4 con clases 5, 29 y 41 (esperado C4 = 4):
+  a=  -5 c=   5 orden=4 OK ciclico=True
+  a=  20 c=  80 orden=4 OK ciclico=True
+  a= -15 c=  49 orden=4 OK ciclico=True
+  a= -30 c= 184 orden=4 OK ciclico=True
+
+VEREDICTO: OK si todas las lineas dicen OK.

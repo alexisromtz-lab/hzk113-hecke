@@ -1,0 +1,204 @@
+=== H_ZK_113 / Paso 6: diagrama de fases intermedio + Galois ===
+
+==============================================================================
+CASO a_disjuntas_2: 2 aristas disjuntas (x0x1, x2x3) -> residual (Z/2)^2, componentes (2,2,1)
+==============================================================================
+PARAMS (plantilla) = (3, 4, 1, 0, 0, 0, 2, 2, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 4, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+variables por cuadrica (Q1,Q2,Q3; indices plantilla) = [[0, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4]]
+apariciones por variable = [3, 2, 2, 3, 3]
+=> cada variable aparece en >=2 cuadricas (soporte no triangular) OK
+aristas grafo (plantilla) = [(0, 3), (1, 2)]
+aristas grafo (etiquetas originales pedidas) = [(0, 1), (2, 3)]
+tamanos de componentes = [2, 2, 1]
+prediccion de grados de factores por caracteres (2 * componentes) = [2, 4, 4]
+Buchberger jacobiano: len(G)=26, pasos S=13, potencias puras={0: 5, 1: 5, 2: 5, 3: 5, 4: 5}
+=> unico punto singular afin = origen => curva lisa sobre F5bar OK
+chequeo F5: contador=0, enumeracion directa=0 OK
+chequeo F25: contador=48, enumeracion=48, singulares=0 OK
+r=1: q=5^1, |C(F_q)| = 0
+r=2: q=5^2, |C(F_q)| = 48
+r=3: q=5^3, |C(F_q)| = 168
+r=4: q=5^4, |C(F_q)| = 712
+r=5: q=5^5, |C(F_q)| = 3080
+Ns = [0, 48, 168, 712, 3080]
+S_r = 5^r+1-N_r = [6, -22, -42, -86, 46]
+e_1..e_5 = [6, 29, 88, 250, 556]
+P_1(T) grado = 10
+P_1(T) coeffs asc = [1, -6, 29, -88, 250, -556, 1250, -2200, 3625, -3750, 3125]
+ecuacion funcional P_1(T)=5^5 T^10 P_1(1/(5T)): OK
+factor deg 2: [1, -2, 5] irreducible mod 3 => irreducible en Q
+factor deg 4: [1, -4, 12, -20, 25] irreducible mod 3 => irreducible en Q
+factor deg 4: [1, 0, 4, 0, 25] irreducible en Q (prueba exacta por divisores)
+producto exacto de factores = P_1(T) OK
+grados de factores = [2, 4, 4]
+=> coinciden con la prediccion 2 * tamanos de componentes OK
+RH: A_sf grado=4, raices reales=4, en [0,20]=4
+=> todas las raices de A_sf reales en [0,20] => RH OK
+
+==============================================================================
+CASO a_encadenadas_2: 2 aristas encadenadas (x0x1, x1x2) -> residual (Z/2)^2, componentes (3,1,1)
+==============================================================================
+PARAMS (plantilla) = (1, 4, 1, 0, 0, 0, 3, 2, 2, 0, 0, 0, 0, 0, 0, 4, 0, 0, 2, 4, 4, 2, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+variables por cuadrica (Q1,Q2,Q3; indices plantilla) = [[0, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4]]
+apariciones por variable = [3, 2, 2, 3, 3]
+=> cada variable aparece en >=2 cuadricas (soporte no triangular) OK
+aristas grafo (plantilla) = [(0, 2), (1, 2)]
+aristas grafo (etiquetas originales pedidas) = [(0, 1), (1, 2)]
+tamanos de componentes = [3, 1, 1]
+prediccion de grados de factores por caracteres (2 * componentes) = [2, 2, 6]
+Buchberger jacobiano: len(G)=26, pasos S=13, potencias puras={0: 5, 1: 5, 2: 5, 3: 5, 4: 5}
+=> unico punto singular afin = origen => curva lisa sobre F5bar OK
+chequeo F5: contador=8, enumeracion directa=8 OK
+chequeo F25: contador=24, enumeracion=24, singulares=0 OK
+r=1: q=5^1, |C(F_q)| = 8
+r=2: q=5^2, |C(F_q)| = 24
+r=3: q=5^3, |C(F_q)| = 128
+r=4: q=5^4, |C(F_q)| = 632
+r=5: q=5^5, |C(F_q)| = 2928
+Ns = [8, 24, 128, 632, 2928]
+S_r = 5^r+1-N_r = [-2, 2, -2, -6, 198]
+e_1..e_5 = [-2, 1, 0, 2, 36]
+P_1(T) grado = 10
+P_1(T) coeffs asc = [1, 2, 1, 0, 2, -36, 10, 0, 125, 1250, 3125]
+ecuacion funcional P_1(T)=5^5 T^10 P_1(1/(5T)): OK
+factor deg 2: [1, -2, 5] irreducible mod 3 => irreducible en Q
+factor deg 2: [1, 4, 5] irreducible mod 3 => irreducible en Q
+factor deg 6: [1, 0, -1, -8, -5, 0, 125] irreducible mod 3 => irreducible en Q
+producto exacto de factores = P_1(T) OK
+grados de factores = [2, 2, 6]
+=> coinciden con la prediccion 2 * tamanos de componentes OK
+RH: A_sf grado=5, raices reales=5, en [0,20]=5
+=> todas las raices de A_sf reales en [0,20] => RH OK
+
+==============================================================================
+CASO b_arbol_parcial_3: 3 aristas en camino parcial (x0x1, x1x2, x2x3) -> residual Z/2, componentes (4,1)
+==============================================================================
+PARAMS (plantilla) = (3, 4, 2, 0, 0, 0, 3, 2, 4, 1, 0, 0, 0, 0, 0, 4, 0, 0, 4, 4, 3, 2, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+variables por cuadrica (Q1,Q2,Q3; indices plantilla) = [[0, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4]]
+apariciones por variable = [3, 2, 2, 3, 3]
+=> cada variable aparece en >=2 cuadricas (soporte no triangular) OK
+aristas grafo (plantilla) = [(0, 2), (0, 3), (1, 2)]
+aristas grafo (etiquetas originales pedidas) = [(0, 1), (1, 2), (2, 3)]
+tamanos de componentes = [4, 1]
+prediccion de grados de factores por caracteres (2 * componentes) = [2, 8]
+Buchberger jacobiano: len(G)=27, pasos S=14, potencias puras={0: 5, 1: 5, 2: 5, 3: 5, 4: 5}
+=> unico punto singular afin = origen => curva lisa sobre F5bar OK
+chequeo F5: contador=4, enumeracion directa=4 OK
+chequeo F25: contador=42, enumeracion=42, singulares=0 OK
+r=1: q=5^1, |C(F_q)| = 4
+r=2: q=5^2, |C(F_q)| = 42
+r=3: q=5^3, |C(F_q)| = 94
+r=4: q=5^4, |C(F_q)| = 654
+r=5: q=5^5, |C(F_q)| = 3344
+Ns = [4, 42, 94, 654, 3344]
+S_r = 5^r+1-N_r = [2, -16, 32, -28, -218]
+e_1..e_5 = [2, 10, 28, 77, 152]
+P_1(T) grado = 10
+P_1(T) coeffs asc = [1, -2, 10, -28, 77, -152, 385, -700, 1250, -1250, 3125]
+ecuacion funcional P_1(T)=5^5 T^10 P_1(1/(5T)): OK
+factor deg 2: [1, 1, 5] irreducible mod 2 => irreducible en Q
+factor deg 8: [1, -3, 8, -21, 58, -105, 200, -375, 625] irreducible mod 11 => irreducible en Q
+producto exacto de factores = P_1(T) OK
+grados de factores = [2, 8]
+=> coinciden con la prediccion 2 * tamanos de componentes OK
+RH: A_sf grado=5, raices reales=5, en [0,20]=5
+=> todas las raices de A_sf reales en [0,20] => RH OK
+
+==============================================================================
+CASO c_ciclo_triangulo_mas_arista_4: 4 aristas con ciclo (x0x1, x1x2, x0x2, x3x4) -> residual Z/2, componentes (3,2)
+==============================================================================
+PARAMS (plantilla) = (1, 2, 1, 0, 0, 0, 2, 1, 1, 0, 0, 2, 1, 0, 0, 2, 0, 0, 1, 1, 2, 2, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+variables por cuadrica (Q1,Q2,Q3; indices plantilla) = [[0, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4]]
+apariciones por variable = [3, 2, 2, 3, 3]
+=> cada variable aparece en >=2 cuadricas (soporte no triangular) OK
+aristas grafo (plantilla) = [(0, 1), (0, 2), (1, 2), (3, 4)]
+aristas grafo (etiquetas originales pedidas) = [(0, 1), (0, 2), (1, 2), (3, 4)]
+tamanos de componentes = [3, 2]
+prediccion de grados de factores por caracteres (2 * componentes) = [4, 6]
+Buchberger jacobiano: len(G)=24, pasos S=11, potencias puras={0: 5, 1: 5, 2: 5, 3: 5, 4: 5}
+=> unico punto singular afin = origen => curva lisa sobre F5bar OK
+chequeo F5: contador=6, enumeracion directa=6 OK
+chequeo F25: contador=30, enumeracion=30, singulares=0 OK
+r=1: q=5^1, |C(F_q)| = 6
+r=2: q=5^2, |C(F_q)| = 30
+r=3: q=5^3, |C(F_q)| = 120
+r=4: q=5^4, |C(F_q)| = 734
+r=5: q=5^5, |C(F_q)| = 3246
+Ns = [6, 30, 120, 734, 3246]
+S_r = 5^r+1-N_r = [0, -4, 6, -108, -120]
+e_1..e_5 = [0, 2, 2, 29, -20]
+P_1(T) grado = 10
+P_1(T) coeffs asc = [1, 0, 2, -2, 29, 20, 145, -50, 250, 0, 3125]
+ecuacion funcional P_1(T)=5^5 T^10 P_1(1/(5T)): OK
+factor deg 4: [1, -1, 0, -5, 25] irreducible mod 3 => irreducible en Q
+factor deg 6: [1, 1, 3, 6, 15, 25, 125] irreducible mod 3 => irreducible en Q
+producto exacto de factores = P_1(T) OK
+grados de factores = [4, 6]
+=> coinciden con la prediccion 2 * tamanos de componentes OK
+RH: A_sf grado=5, raices reales=5, en [0,20]=5
+=> todas las raices de A_sf reales en [0,20] => RH OK
+
+==============================================================================
+TEST DE GALOIS: P_1(T) (grado 10) y R(Y)=Y^5-3Y^4-23Y^3+55Y^2+118Y-144
+==============================================================================
+identidad P_1(T) = T^5 R(5T + 1/T) verificada exactamente
+R(Y) coeffs asc = [-144, 118, 55, -23, -3, 1]
+q= 2: P_1 no squarefree mod q (q divide el discriminante; se excluye)
+q= 3: P_1 factor degs=[1, 1, 8]          ciclo=1^2*8      | R factor degs=[1, 4]         ciclo=1*4
+q= 7: P_1 factor degs=[2, 2, 2, 2, 2]    ciclo=2^5        | R factor degs=[1, 1, 1, 2]   ciclo=1^3*2
+q=11: P_1 no squarefree mod q (q divide el discriminante; se excluye)
+q=13: P_1 factor degs=[2, 2, 3, 3]       ciclo=2^2*3^2    | R factor degs=[2, 3]         ciclo=2*3
+q=17: P_1 factor degs=[5, 5]             ciclo=5^2        | R factor degs=[5]            ciclo=5
+q=19: P_1 no squarefree mod q (q divide el discriminante; se excluye)
+q=23: P_1 factor degs=[10]               ciclo=10         | R factor degs=[5]            ciclo=5
+q=29: P_1 factor degs=[1, 1, 4, 4]       ciclo=1^2*4^2    | R factor degs=[1, 4]         ciclo=1*4
+q=31: P_1 factor degs=[2, 4, 4]          ciclo=2*4^2      | R factor degs=[1, 4]         ciclo=1*4
+q=37: P_1 factor degs=[1, 1, 2, 6]       ciclo=1^2*2*6    | R factor degs=[1, 1, 3]      ciclo=1^2*3
+q=41: P_1 factor degs=[5, 5]             ciclo=5^2        | R factor degs=[5]            ciclo=5
+q=43: P_1 factor degs=[10]               ciclo=10         | R factor degs=[5]            ciclo=5
+q=47: P_1 factor degs=[1, 1, 8]          ciclo=1^2*8      | R factor degs=[1, 4]         ciclo=1*4
+q=53: P_1 factor degs=[2, 8]             ciclo=2*8        | R factor degs=[1, 4]         ciclo=1*4
+q=59: P_1 factor degs=[1, 1, 2, 2, 4]    ciclo=1^2*2^2*4  | R factor degs=[1, 1, 1, 2]   ciclo=1^3*2
+q=61: P_1 factor degs=[1, 1, 1, 1, 2, 4] ciclo=1^4*2*4    | R factor degs=[1, 1, 1, 2]   ciclo=1^3*2
+q=67: P_1 factor degs=[1, 1, 8]          ciclo=1^2*8      | R factor degs=[1, 4]         ciclo=1*4
+q=71: P_1 factor degs=[1, 1, 2, 2, 4]    ciclo=1^2*2^2*4  | R factor degs=[1, 2, 2]      ciclo=1*2^2
+q=73: P_1 factor degs=[1, 1, 4, 4]       ciclo=1^2*4^2    | R factor degs=[1, 4]         ciclo=1*4
+q=79: P_1 factor degs=[2, 4, 4]          ciclo=2*4^2      | R factor degs=[1, 4]         ciclo=1*4
+q=83: P_1 factor degs=[1, 1, 1, 1, 6]    ciclo=1^4*6      | R factor degs=[1, 1, 3]      ciclo=1^2*3
+q=89: P_1 factor degs=[1, 1, 2, 6]       ciclo=1^2*2*6    | R factor degs=[1, 1, 3]      ciclo=1^2*3
+q=97: P_1 factor degs=[2, 8]             ciclo=2*8        | R factor degs=[1, 4]         ciclo=1*4
+
+firmas squarefree de P_1 con q<=100: 21 primos
+distribucion de ciclos de P_1:
+  1^2*8             : 3
+  1^2*2^2*4         : 2
+  1^2*2*6           : 2
+  1^2*4^2           : 2
+  2*4^2             : 2
+  2*8               : 2
+  5^2               : 2
+  10                : 2
+  1^4*2*4           : 1
+  1^4*6             : 1
+  2^5               : 1
+  2^2*3^2           : 1
+distribucion de ciclos de R (proyeccion sobre pares):
+  1*4           : 9
+  5             : 4
+  1^3*2         : 3
+  1^2*3         : 3
+  1*2^2         : 1
+  2*3           : 1
+W(C5) tiene 24 clases de ciclo sobre las 10 raices; tipos observados fuera de W(C5): []
+R mod q contiene tipos 5, 4+1 y 3+... => Gal(R/Q)=S5 (transitivo con 5-ciclo, 3-ciclo y permutacion impar 4-ciclo)
+P_1 mod q contiene 10-ciclos (q=23,43): un 10-ciclo g en W(C5) tiene
+  g^5 = producto de 5 transposiciones = U (cambio de signo global de los 5 pares).
+  Por tanto U pertenece a Gal; con proyeccion S5: 240 | |Gal| <= 3840.
+=> Gal(P_1/Q) embebido en W(C5)=(Z/2)^5 ⋊ S5, compatible con el generico;
+   todos los tipos observados estan en W(C5), sin patron de simetria oculta.
+
+primos con P_1 10-ciclo: [23, 43]
+primos con P_1 5+5: [17, 41]
+primos con R splits-completo (identidad): []
+
+PASO 6 COMPLETO.

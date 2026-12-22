@@ -1,0 +1,86 @@
+==============================================================================
+SECCION A - diccionario completo en 0 y 4*ell (11 primos)
+==============================================================================
+Lema: alpha=A+B*sqrt(Delta), Norm(alpha)=q0^2 =>
+      [alpha]=[2(A-q0)] en K_f^x/K_f^x2.
+G_Q = <[p], [Delta], r_p=[s-2sqrt(p)] si p es cuadrado> en Q^x/Q^x2
+t_q: [q] in G_Q
+t1 : si q=q0^2 -> [s-8ell-2q0] in G_Q;
+     si q/p=qp0^2 (q no cuadrado) ->
+        [2(1-2ell*s/p-qp0)] in G_Q; si no, falso.
+
+ell  valid tq_fail t1_fail   q_sq q/p_sq   none
+  2   2852       0       0     89    125   2638
+  3   2852       0       0     90    124   2638
+  5   2852       0       0     82    102   2668
+  7   2852       0       0     59     26   2767
+ 11   2852       0       0     29     17   2806
+ 13   2852       0       0     23     16   2813
+ 17   2852       0       0     18     10   2824
+ 19   2852       0       0     13      6   2833
+ 23   2852       0       0      9      7   2836
+ 29   2852       0       0      8      5   2839
+ 31   2852       0       0      6      3   2843
+
+TOTAL: valid=31372 tq_fail=0 t1_fail=0
+ramas t1: q_sq=426 q/p_sq=441 none=30505
+=> 0 discrepancias en 31372 casos exactos.
+
+==============================================================================
+SECCION B - H1: rama q/p cuadrado y resguardo de signo
+==============================================================================
+caja |s|<=25, |p|<=36, ell in {2,3,5,7,11,13} (17112 casos):
+  {'q_sq': 372, 'q/p_sq': 410, 'none': 16330, 'q_nsq_t1T': 74, 'q_nsq_t1F': 16666, 'norm_viol': 0, 't1_fail': 0, 'tq_fail': 0}
+
+Resguardo de signo: cambiar q0 por -q0 cambia el residuo
+2(A-q0) por 2(A+q0); su producto es 4(A^2-q0^2)=4*Delta*B^2,
+es decir difieren por [Delta], que ya esta en G_Q. Ademas
+A-2q0=0 implicaria Norm=q0^2 y Delta=0, excluido (Delta no
+cuadrado); el signo nunca anula el criterio.
+
+==============================================================================
+SECCION C - estratos para primos grandes: 6 no se estabiliza
+==============================================================================
+ell estratos extra
+(caja principal |s|<=12, |p|<=25, 792 validos por ell)
+  2       11    7 core4  C2/r1,C4/r0,C4/r1,D4/r0,D4/r1,V4/r0,V4/r1
+  3        9    5 core4  C2/r1,C4/r1,D4/r0,D4/r1,V4/r1
+  5        8    4 core4  C4/r0,D4/r0,D4/r1,V4/r1
+  7        7    3 core4  D4/r0,D4/r1,V4/r1
+ 11        6    2 core4  C2/r1,D4/r1
+ 13        6    2 core4  D4/r0,D4/r1
+ 17        6    2 core4  D4/r0,D4/r1
+ 19        5    1 core4  D4/r1
+ 23        5    1 core4  V4/r1
+ 29        5    1 core4  D4/r1
+ 31        6    2 core4  D4/r1,V4/r1
+ 37        4    0 core4  
+ 41        5    1 core4  V4/r1
+ 43        5    1 core4  D4/r1
+
+Hipotesis '6 estable desde ell=11' falsada:
+11,13,17 -> 6; 19,23,29 -> 5; 31 -> 6; 37 -> 4; 41,43 -> 5.
+Lo estable es el esqueleto generico de 4 estratos con rv=2
+(C2/ru0, C4/ru1, D4/ru2, V4/ru1); los estratos extra son
+colisiones rv=0 o rv=1 que entran y salen segun las clases
+de q, q/p y p en la caja.
+
+==============================================================================
+RESUMEN PASO 17 Y PROYECCION
+==============================================================================
+1. Diccionario de dos puntos cerrado:
+   r_p/p, r_q, r_beta con G_Q determinan t_q y t1.
+   0 fallos en 11*2852=31372 casos; H1 con 0 fallos en 17112.
+2. El criterio no depende del signo de sqrt: la ambiguedad
+   es multiplicar por [Delta], ya incluida en G_Q.
+3. Estratificacion: esqueleto generico de 4 estratos (rv=2)
+   + colisiones esporadicas; no hay estabilizacion en 6.
+4. Proyeccion a dimension d:
+   el morfismo T->T+ell/T tiene 2 puntos criticos 0 y 4ell;
+   en grado d la norma deja de ser cuadratica y el residuo
+   unario pasa a una clase en H1(G,mu2) / cociente de normas.
+   El cociclo [c] de (-12,8) es la version no trivial de ese
+   mismo dato; el esqueleto generico y las colisiones esporadicas
+   son el modelo de estratificacion a proyectar.
+
+PASO 17 COMPLETO.

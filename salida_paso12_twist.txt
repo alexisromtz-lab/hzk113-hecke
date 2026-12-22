@@ -1,0 +1,81 @@
+PASO 12 HZK_113 — twist constante, norma y S_d x C2
+==============================================================================
+SECCION A — twist constante de los tres factores excepcionales
+==============================================================================
+
+sextica excepcional (23: 2->3): factorizacion sobre Q(sqrt(-1))
+  deg 3: T**3 + T**2/5 + T/25 - 2*I*T/25 + 1/25 - 2*I/25
+  deg 3: T**3 + T**2/5 + T/25 + 2*I*T/25 + 1/25 + 2*I/25
+  grados: [3, 3]
+  primer c racional con [3,3]: -1 (grados [3, 3])
+  N_d = Res(g,Y^2-20) = -256
+
+octica excepcional (6: 3->2): factorizacion sobre Q(sqrt(-1))
+  deg 4: T**4 - T**3/5 - 2*I*T**3/5 + 4*I*T**2/25 + T/25 - 2*I*T/25 - 1/25
+  deg 4: T**4 - T**3/5 + 2*I*T**3/5 - 4*I*T**2/25 + T/25 + 2*I*T/25 - 1/25
+  grados: [4, 4]
+  primer c racional con [4,4]: -1 (grados [4, 4])
+  N_d = Res(g,Y^2-20) = 4096
+
+octica excepcional (21: 2->1): factorizacion sobre Q(sqrt(-3))
+  deg 4: T**4 + 2*T**3/5 - sqrt(3)*I*T**3/5 + 2*T**2/25 + 2*T/25 + sqrt(3)*I*T/25 + 1/25
+  deg 4: T**4 + 2*T**3/5 + sqrt(3)*I*T**3/5 + 2*T**2/25 + 2*T/25 - sqrt(3)*I*T/25 + 1/25
+  grados: [4, 4]
+  primer c racional con [4,4]: -3 (grados [4, 4])
+  N_d = Res(g,Y^2-20) = 4096
+
+==============================================================================
+SECCION B — clases cuadraticas de los factores cuadraticos
+==============================================================================
+
+caso (22, 4, 2) grados [2, 2, 6]
+  [1, -2, 5]  Y=  2  D= -16  clase=-1
+  [1, 0, 5]  Y=  0  D= -20  clase=-5
+  clases: [-1, -5] | hay par igual: False
+
+caso (23, 2, 3) grados [2, 2, 6]
+  [1, 1, 5]  Y= -1  D= -19  clase=-19
+  [1, 3, 5]  Y= -3  D= -11  clase=-11
+  clases: [-19, -11] | hay par igual: False
+
+caso (20, 3, 4) grados [2, 2, 6]
+  [1, 1, 5]  Y= -1  D= -19  clase=-19
+  [1, 4, 5]  Y= -4  D=  -4  clase=-1
+  clases: [-19, -1] | hay par igual: False
+
+caso (22, 4, 3) grados [2, 2, 2, 4]
+  [1, 1, 5]  Y= -1  D= -19  clase=-19
+  [1, 2, 5]  Y= -2  D= -16  clase=-1
+  [1, 4, 5]  Y= -4  D=  -4  clase=-1
+  clases: [-19, -1, -1] | hay par igual: True
+
+==============================================================================
+SECCION C — filtro de norma y caza de sum0
+==============================================================================
+  deg 8 N=4096 cuadrado | c=-1 | Gal(g)=24 | S_d x C2 (twist racional) | ['sweep_6_3->2']
+  deg 8 N=2209 cuadrado | c=None | Gal(g)=8 | proyeccion pequena (Gal(g)=8) | ['sweep_2_2->4']
+  deg 8 N=4096 cuadrado | c=-3 | Gal(g)=24 | S_d x C2 (twist racional) | ['sweep_21_2->1']
+
+factores con N_d cuadrado: 3
+  2 x S_d x C2 (twist racional)
+  1 x proyeccion pequena (Gal(g)=8)
+  lectura: para d par, N_d cuadrado es automatico si las D_i comparten clase;
+  el discriminante real es el split sobre Q(sqrt(c)) y Gal(g), no la norma sola.
+
+==============================================================================
+SECCION D — tercera categoria: proyeccion pequena (octica par)
+==============================================================================
+octica par: [1, 0, -3, 0, 27, 0, -75, 0, 625]
+g(Y) = [107, 0, -23, 0, 1] | factor g: Y**4 - 23*Y**2 + 107
+Gal(g) orden: 8 (D4, no S4)
+perfil: {'4^2': 8, '2^4': 12, '1^4*2^2': 2}
+tipos observados: [(2, 2, 1, 1, 1, 1), (2, 2, 2, 2), (4, 4)]
+  D4 (orden 8): tipos [(1, 1, 1, 1, 1, 1, 1, 1), (2, 2, 1, 1, 1, 1), (2, 2, 2, 2), (4, 4)]
+    observado contenido: True; faltan []
+  D4 x C2 (orden 16): tipos [(1, 1, 1, 1, 1, 1, 1, 1), (2, 2, 1, 1, 1, 1), (2, 2, 2, 2), (4, 4)]
+    observado contenido: True; faltan []
+lectura: N=2209=47^2 NO es sum0; es una octica par con Gal(g)=D4.
+El grupo de la octica es D4 (orden 8) o D4 x C2 (orden 16), no 48/192/384.
+Es la tercera categoria: proyeccion pequena, nucleo de signo trivial o global.
+
+PASO 12 COMPLETO.

@@ -1,0 +1,28 @@
+=== H_ZK_112 / Falsador B v2: Q1 + lambda*x2*x3, lambda=2, p=5 ===
+r=1: q=5^1, |C(F_q)| = 8
+r=2: q=5^2, |C(F_q)| = 48
+r=3: q=5^3, |C(F_q)| = 104
+r=4: q=5^4, |C(F_q)| = 632
+r=5: q=5^5, |C(F_q)| = 3208
+Ns = [8, 48, 104, 632, 3208]
+r=1: contador O(q) = enumeracion directa en P^4(F_5) = 8 OK
+r=2: N_2=48 coincide con la enumeracion directa previa en P^4(F_25)
+S_r = 5^r + 1 - N_r = [-2, -22, 22, -6, -82]
+e_1..e_5 = [-2, 13, -16, 70, -60]
+P_1(T) grado = 10
+P_1(T) coeffs asc c_0..c_10 = [1, 2, 13, 16, 70, 60, 350, 400, 1625, 1250, 3125]
+ecuacion funcional P_1(T)=5^5 T^10 P_1(1/(5T)): OK
+factores cuadraticos elipticos hallados (trazas a): [-2, 0, 0]
+grado del resto = 4
+resto asc = ['1', '0', '-2', '0', '25']
+cuadraticas: ['1-(-2)T+5T^2', '1-(0)T+5T^2', '1-(0)T+5T^2']
+cuartica resto = [1, 0, -2, 0, 25]
+cuartica reciproca: 1 + aT + bT^2 + 5aT^3 + 25T^4 con a,b = 0 -2
+cuartica irreducible sobre Q (certificado algebraico K=Q(sqrt(-6)): u no es cuadrado)
+nota: Galois V_4 => la cuartica es reducible mod todo primo; la prueba mod p no aplica
+=> A_2 es simple (no isogena a producto de elipticas)
+cotas Hasse en las 3 cuadraticas: OK
+cuartica RH: A_sf grado = 1 ; raices reales = 1 ; en [0,20] = 1 ; A_sf = ['-12', '1']
+=> todas las raices de A_sf en [0,4*5=20] => RH OK en A_2
+P_1(T) = (cuartica) * prod(1-{a}T+5T^2) verificado exactamente
+=> la simetria residual (Z/2)^3 impone bloque 2+1+1+1; NO hay grado 10 irreducible.

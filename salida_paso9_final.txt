@@ -1,0 +1,248 @@
+PASO 9 HZK_113: familia de soportes (4,1), refinamientos e invariantes de Galois
+==============================================================================
+SECCION 1 — censo de emplazamientos de aristas del grafo (4,1)
+==============================================================================
+Aristas plantilla fijas: (0,3), (0,2), (1,2).
+Cuadricas permitidas: (0,3) in {Q1,Q2,Q3}; (0,2) in {Q2,Q3}; (1,2) in {Q2,Q3}.
+Total de emplazamientos: 3*2*2 = 12.
+
+choice=(q03,q02,q12) | soporte | liso_F5bar | nota
+  (1, 2, 2)      | True    | True       | G=29 pasos=16
+  (1, 2, 3)      | False   | False      | no pure power for x1
+  (1, 3, 2)      | True    | True       | G=27 pasos=14
+  (1, 3, 3)      | False   | False      | no pure power for x1
+  (2, 2, 2)      | True    | True       | G=27 pasos=14
+  (2, 2, 3)      | False   | False      | no pure power for x0
+  (2, 3, 2)      | True    | True       | G=27 pasos=14
+  (2, 3, 3)      | False   | False      | no pure power for x0
+  (3, 2, 2)      | True    | True       | G=25 pasos=12
+  (3, 2, 3)      | False   | False      | no pure power for x1
+  (3, 3, 2)      | True    | True       | G=26 pasos=13
+  (3, 3, 3)      | False   | False      | no pure power for x1
+
+Emplazamientos lisos: 6/12 (exactamente los que mantienen (1,2) en Q2).
+Los 6 restantes tienen soporte triangular (x1 en una sola cuadrica) y son singulares.
+
+==============================================================================
+LOS 6 MIEMBROS LISOS DE LA FAMILIA
+==============================================================================
+
+------------------------------------------------------------------------------
+MIEMBRO A: (q03,q02,q12) = (1, 2, 2)  |  arista (1,2) en Q2
+------------------------------------------------------------------------------
+Ns = [4, 34, 76, 686, 3364]
+P_1(T) = [1, -2, 6, -26, 65, -104, 325, -650, 750, -1250, 3125]  | ecuacion funcional OK | F5 enum = 4
+RH exacta: deg_sf=5, reales=5, en [0,20]=5 OK
+R(Y) = [56, 100, 14, -19, -2, 1]
+factores de R: [[2, 1], [28, 36, -11, -4, 1]]
+factores de P_1 (irreducibles en Q):
+  deg 2: [1, 2, 5]   [mod 3]
+  deg 8: [1, -4, 9, -24, 68, -120, 225, -500, 625]   [mod 3]
+E = C/sigma: |E(F5)|=8, |E(F25)|=32, traza=-2, P_E=[1, 2, 5]
+bloques gruesos 2s_j = [2, 8] | grados P_anti = [8] | exacta [2,8]
+Aut(C) ∩ W(C_5) = 2 elementos (solo {id, sigma})
+
+------------------------------------------------------------------------------
+MIEMBRO C: (q03,q02,q12) = (1, 3, 2)  |  arista (1,2) en Q2
+------------------------------------------------------------------------------
+Ns = [2, 24, 92, 656, 3052]
+P_1(T) = [1, -4, 7, -18, 56, -124, 280, -450, 875, -2500, 3125]  | ecuacion funcional OK | F5 enum = 2
+RH exacta: deg_sf=5, reales=5, en [0,20]=5 OK
+R(Y) = [-144, 76, 62, -18, -4, 1]
+factores de R: [[2, 1], [-4, 1], [18, -14, -2, 1]]
+factores de P_1 (irreducibles en Q):
+  deg 2: [1, -4, 5]   [mod 3]
+  deg 2: [1, 2, 5]   [mod 3]
+  deg 6: [1, -2, 1, -2, 5, -50, 125]   [mod 47]
+E = C/sigma: |E(F5)|=8, |E(F25)|=32, traza=-2, P_E=[1, 2, 5]
+bloques gruesos 2s_j = [2, 8] | grados P_anti = [2, 6] | bloque 8 -> 2+6
+Aut(C) ∩ W(C_5) = 2 elementos (solo {id, sigma})
+
+------------------------------------------------------------------------------
+MIEMBRO base: (q03,q02,q12) = (2, 2, 2)  |  arista (1,2) en Q2
+------------------------------------------------------------------------------
+Ns = [4, 42, 94, 654, 3344]
+P_1(T) = [1, -2, 10, -28, 77, -152, 385, -700, 1250, -1250, 3125]  | ecuacion funcional OK | F5 enum = 4
+RH exacta: deg_sf=5, reales=5, en [0,20]=5 OK
+R(Y) = [28, 52, 12, -15, -2, 1]
+factores de R: [[1, 1], [28, 24, -12, -3, 1]]
+factores de P_1 (irreducibles en Q):
+  deg 2: [1, 1, 5]   [mod 2]
+  deg 8: [1, -3, 8, -21, 58, -105, 200, -375, 625]   [mod 11]
+E = C/sigma: |E(F5)|=7, |E(F25)|=35, traza=-1, P_E=[1, 1, 5]
+bloques gruesos 2s_j = [2, 8] | grados P_anti = [8] | exacta [2,8]
+Aut(C) ∩ W(C_5) = 2 elementos (solo {id, sigma})
+
+------------------------------------------------------------------------------
+MIEMBRO B: (q03,q02,q12) = (2, 3, 2)  |  arista (1,2) en Q2
+------------------------------------------------------------------------------
+Ns = [4, 42, 94, 654, 3344]
+P_1(T) = [1, -2, 10, -28, 77, -152, 385, -700, 1250, -1250, 3125]  | ecuacion funcional OK | F5 enum = 4
+RH exacta: deg_sf=5, reales=5, en [0,20]=5 OK
+R(Y) = [28, 52, 12, -15, -2, 1]
+factores de R: [[1, 1], [28, 24, -12, -3, 1]]
+factores de P_1 (irreducibles en Q):
+  deg 2: [1, 1, 5]   [mod 2]
+  deg 8: [1, -3, 8, -21, 58, -105, 200, -375, 625]   [mod 11]
+E = C/sigma: |E(F5)|=7, |E(F25)|=35, traza=-1, P_E=[1, 1, 5]
+bloques gruesos 2s_j = [2, 8] | grados P_anti = [8] | exacta [2,8]
+Aut(C) ∩ W(C_5) = 2 elementos (solo {id, sigma})
+
+------------------------------------------------------------------------------
+MIEMBRO U: (q03,q02,q12) = (3, 2, 2)  |  arista (1,2) en Q2
+------------------------------------------------------------------------------
+Ns = [4, 46, 118, 702, 3344]
+P_1(T) = [1, -2, 12, -24, 95, -140, 475, -600, 1500, -1250, 3125]  | ecuacion funcional OK | F5 enum = 4
+RH exacta: deg_sf=5, reales=5, en [0,20]=5 OK
+R(Y) = [0, 40, 16, -13, -2, 1]
+factores de R: [[0, 1], [-8, 0, 1], [-5, -2, 1]]
+factores de P_1 (irreducibles en Q):
+  deg 2: [1, 0, 5]   [mod 11]
+  deg 4: [1, -2, 5, -10, 25]   [mod 7]
+  deg 4: [1, 0, 2, 0, 25]   [Q (prueba exacta por divisores)]
+E = C/sigma: |E(F5)|=6, |E(F25)|=36, traza=0, P_E=[1, 0, 5]
+bloques gruesos 2s_j = [2, 8] | grados P_anti = [4, 4] | bloque 8 -> 4+4
+Aut(C) ∩ W(C_5) = 2 elementos (solo {id, sigma})
+
+------------------------------------------------------------------------------
+MIEMBRO V: (q03,q02,q12) = (3, 3, 2)  |  arista (1,2) en Q2
+------------------------------------------------------------------------------
+Ns = [4, 46, 118, 702, 3344]
+P_1(T) = [1, -2, 12, -24, 95, -140, 475, -600, 1500, -1250, 3125]  | ecuacion funcional OK | F5 enum = 4
+RH exacta: deg_sf=5, reales=5, en [0,20]=5 OK
+R(Y) = [0, 40, 16, -13, -2, 1]
+factores de R: [[0, 1], [-8, 0, 1], [-5, -2, 1]]
+factores de P_1 (irreducibles en Q):
+  deg 2: [1, 0, 5]   [mod 11]
+  deg 4: [1, -2, 5, -10, 25]   [mod 7]
+  deg 4: [1, 0, 2, 0, 25]   [Q (prueba exacta por divisores)]
+E = C/sigma: |E(F5)|=6, |E(F25)|=36, traza=0, P_E=[1, 0, 5]
+bloques gruesos 2s_j = [2, 8] | grados P_anti = [4, 4] | bloque 8 -> 4+4
+Aut(C) ∩ W(C_5) = 2 elementos (solo {id, sigma})
+
+==============================================================================
+RESUMEN DE LA FAMILIA (rejilla q03 x q02; arista (1,2) siempre en Q2)
+==============================================================================
+q03 \ q02 | q02=Q2 (Q2)                 | q02=Q3 (Q3)
+----------+-----------------------------+-----------------------------
+  Q1     | A: [2, 8] exacta [2,8] P_E=[1, 2, 5] | C: [2, 2, 6] bloque 8 -> 2+6 P_E=[1, 2, 5]
+  Q2     | base: [2, 8] exacta [2,8] P_E=[1, 1, 5] | B: [2, 8] exacta [2,8] P_E=[1, 1, 5]
+  Q3     | U: [2, 4, 4] bloque 8 -> 4+4 P_E=[1, 0, 5] | V: [2, 4, 4] bloque 8 -> 4+4 P_E=[1, 0, 5]
+
+Clases de isogenia (P_1 identico):
+  P_1 identico: ['B', 'base']  (P1=[1, -2, 10, -28, 77, -152, 385, -700, 1250, -1250, 3125])
+  P_1 identico: ['U', 'V']  (P1=[1, -2, 12, -24, 95, -140, 475, -600, 1500, -1250, 3125])
+
+Chequeo de equivalencia monomial de redes (3840 transformaciones firmadas):
+  base ~ B: 0 equivalencias monomiales
+  U ~ V: 0 equivalencias monomiales
+=> los colapsos base=B y U=V son coincidencias de clase de isogenia (P1 identico),
+   no simetrias de coordenadas firmadas (isomorfismo general queda abierto).
+
+Factores irreducibles compartidos entre estratos (Paso 6-9):
+  [1, -2, 5] -> ['a_disjuntas_2', 'a_encadenadas_2']
+  [1, 0, 5] -> ['d_1_cruzado_no_triangular', 'grid_U', 'grid_V']
+  [1, 1, 5] -> ['b_arbol_parcial_3', 'grid_B', 'grid_base']
+  [1, 2, 5] -> ['d_1_cruzado_no_triangular', 'grid_A', 'grid_C']
+  [1, 4, 5] -> ['a_encadenadas_2', 'd_1_cruzado_no_triangular']
+  [1, -2, 5, -10, 25] -> ['grid_U', 'grid_V']
+  [1, 0, 2, 0, 25] -> ['d_1_cruzado_no_triangular', 'grid_U', 'grid_V']
+  [1, -3, 8, -21, 58, -105, 200, -375, 625] -> ['b_arbol_parcial_3', 'grid_B', 'grid_base']
+=> recurrencias atendidas: [1,0,2,0,25] y [1,0,5] en d y U/V; [1,2,5] en A y C.
+
+==============================================================================
+SECCION 2 — invariantes de Galois de los 5 cuarticos de la familia
+==============================================================================
+Cuarticos irreducibles que aparecen en Paso 6-9:
+
+------------------------------------------------------------------------------
+Q1 = [1, 0, 4, 0, 25]   (a_disjuntas; bloque 4)
+------------------------------------------------------------------------------
+irreducible en Q: Q (prueba exacta por divisores)
+autoreciproco: c4 = 25*c0 y c3 = 5*c1  => Gal <= D4 (centralizador de (12)(34))
+factorizacion T^2 QY(5T+1/T): QY(Y) = Y^2 + (0)Y + (-6), disc(QY) = 24
+disc(monica) = 112896/9765625 = 2^8 * 3^2 * 7^2 / 5^10
+disc(entera, quartic original) = 2822400 = 2^8 * 3^2 * 5^2 * 7^2
+disc cuadrado en Q: True
+resolvente cubica (asc): ['16/625', '-4/25', '-4/25', '1'] => split3 raices racionales: ['-2/5', '4/25', '2/5']
+ley de Legendre verificada para todo q squarefree <= 100: 1^4 <=> (6/q)=+1 y (-14/q)=+1 ; si no 2^2
+mod q<=100: 0/21 irreducibles | patrones: {'2^2': 18, '1^4': 3}
+=> Gal = V4
+
+------------------------------------------------------------------------------
+Q2 = [1, -4, 12, -20, 25]   (a_disjuntas; bloque 4)
+------------------------------------------------------------------------------
+irreducible en Q: mod 3
+autoreciproco: c4 = 25*c0 y c3 = 5*c1  => Gal <= D4 (centralizador de (12)(34))
+factorizacion T^2 QY(5T+1/T): QY(Y) = Y^2 + (-4)Y + (2), disc(QY) = 8
+disc(monica) = 10496/9765625 = 2^8 * 41 / 5^10
+disc(entera, quartic original) = 262400 = 2^8 * 5^2 * 41
+disc cuadrado en Q: False
+resolvente cubica (asc): ['16/625', '-4/125', '-12/25', '1'] => lin_quad raices racionales: ['2/5']
+  discriminante del factor cuadratico del resolvente: 164/625 | cuadrado? False
+disc y resolvente-cuadratica definen el MISMO campo cuadratico: disc/quad_disc es cuadrado en Q
+mod q<=100: 7/22 irreducibles | patrones: {'4': 7, '1^2*2': 7, '1^4': 3, '2^2': 5}
+=> Gal = D4
+
+------------------------------------------------------------------------------
+Q3 = [1, 0, 2, 0, 25]   (d_1_cruzado y U/V; bloque 4)
+------------------------------------------------------------------------------
+irreducible en Q: Q (prueba exacta por divisores)
+autoreciproco: c4 = 25*c0 y c3 = 5*c1  => Gal <= D4 (centralizador de (12)(34))
+factorizacion T^2 QY(5T+1/T): QY(Y) = Y^2 + (0)Y + (-8), disc(QY) = 32
+disc(monica) = 147456/9765625 = 2^14 * 3^2 / 5^10
+disc(entera, quartic original) = 3686400 = 2^14 * 3^2 * 5^2
+disc cuadrado en Q: True
+resolvente cubica (asc): ['8/625', '-4/25', '-2/25', '1'] => split3 raices racionales: ['-2/5', '2/25', '2/5']
+ley de Legendre verificada para todo q squarefree <= 100: 1^4 <=> (2/q)=+1 y (-3/q)=+1 ; si no 2^2
+mod q<=100: 0/22 irreducibles | patrones: {'1^4': 5, '2^2': 17}
+=> Gal = V4
+
+------------------------------------------------------------------------------
+Q4 = [1, -1, 0, -5, 25]   (c_ciclo+arista; bloque 4)
+------------------------------------------------------------------------------
+irreducible en Q: mod 3
+autoreciproco: c4 = 25*c0 y c3 = 5*c1  => Gal <= D4 (centralizador de (12)(34))
+factorizacion T^2 QY(5T+1/T): QY(Y) = Y^2 + (-1)Y + (-10), disc(QY) = 41
+disc(monica) = 26896/1953125 = 2^4 * 41^2 / 5^9
+disc(entera, quartic original) = 3362000 = 2^4 * 5^3 * 41^2
+disc cuadrado en Q: False
+resolvente cubica (asc): ['-2/625', '-19/125', '0', '1'] => lin_quad raices racionales: ['2/5']
+  discriminante del factor cuadratico del resolvente: 16/125 | cuadrado? False
+disc y resolvente-cuadratica definen el MISMO campo cuadratico: disc/quad_disc es cuadrado en Q
+mod q<=100: 8/22 irreducibles | patrones: {'4': 8, '2^2': 8, '1^2*2': 5, '1^4': 1}
+=> Gal = D4
+
+------------------------------------------------------------------------------
+Q5 = [1, -2, 5, -10, 25]   (U/V; sumando 4 dentro del bloque 8)
+------------------------------------------------------------------------------
+irreducible en Q: mod 7
+autoreciproco: c4 = 25*c0 y c3 = 5*c1  => Gal <= D4 (centralizador de (12)(34))
+factorizacion T^2 QY(5T+1/T): QY(Y) = Y^2 + (-2)Y + (-5), disc(QY) = 24
+disc(monica) = 16704/1953125 = 2^6 * 3^2 * 29 / 5^9
+disc(entera, quartic original) = 2088000 = 2^6 * 3^2 * 5^3 * 29
+disc cuadrado en Q: False
+resolvente cubica (asc): ['12/625', '-16/125', '-1/5', '1'] => lin_quad raices racionales: ['2/5']
+  discriminante del factor cuadratico del resolvente: 29/125 | cuadrado? False
+disc y resolvente-cuadratica definen el MISMO campo cuadratico: disc/quad_disc es cuadrado en Q
+mod q<=100: 9/21 irreducibles | patrones: {'4': 9, '2^2': 4, '1^2*2': 4, '1^4': 4}
+=> Gal = D4
+
+==============================================================================
+RESUMEN SECCION 2
+==============================================================================
+Q1: [1, 0, 4, 0, 25] | par(T->-T)=True | Gal=V4 | mod q<=100: 0/21 irr | {'2^2': 18, '1^4': 3}
+Q2: [1, -4, 12, -20, 25] | par(T->-T)=False | Gal=D4 | mod q<=100: 7/22 irr | {'4': 7, '1^2*2': 7, '1^4': 3, '2^2': 5}
+Q3: [1, 0, 2, 0, 25] | par(T->-T)=True | Gal=V4 | mod q<=100: 0/22 irr | {'1^4': 5, '2^2': 17}
+Q4: [1, -1, 0, -5, 25] | par(T->-T)=False | Gal=D4 | mod q<=100: 8/22 irr | {'4': 8, '2^2': 8, '1^2*2': 5, '1^4': 1}
+Q5: [1, -2, 5, -10, 25] | par(T->-T)=False | Gal=D4 | mod q<=100: 9/21 irr | {'4': 9, '2^2': 4, '1^2*2': 4, '1^4': 4}
+
+Lectura de familia:
+- Los 5 cuarticos son autoreciprocos => Gal <= D4.
+- Pares (T->-T simetrico, c1=0): Gal=V4; 0 primos irreducibles mod q<=100 (trampa modular).
+- No pares (c1!=0): Gal=D4; aparecen patrones 4 y 1^2*2; positivo en irreducibles mod q.
+- El mismo grafo (2,2,1) produce un cuartico V4 (Q1) y uno D4 (Q2):
+  el grafo grueso no decide el tipo de Galois; el soporte fino si.
+- En U/V el bloque 8 se parte en dos cuarticos de tipos distintos: Q3 (V4) y Q5 (D4).
+
+PASO 9 COMPLETO.

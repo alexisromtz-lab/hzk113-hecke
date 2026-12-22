@@ -1,0 +1,113 @@
+==============================================================================
+SECCION A - frontera Weil exhaustiva en d=2
+==============================================================================
+cota Weil: |a| <= 2*2sqrt(5), c+20 >= 2sqrt(5)|a|, a^2-4c >= 0
+pares enteros admisibles: 129
+tipos por ley de dos caracteres: {'V4': 47, 'D4': 80, 'C4': 2}
+con certificado de irreducibilidad: {'V4': 29, 'D4': 52, 'C4': 2}
+certificado por tipo: {'C4/mod': 2, 'D4/None': 28, 'D4/mod': 52, 'V4/None': 18, 'V4/Q_divisors': 29}
+C4 admisibles: [(-5, 5, 5, 125, 'mod', 2), (5, 5, 5, 125, 'mod', 2)]
+
+Cinco cuarticos del corpus P10 dentro del censo Weil:
+  Q1: (a,c)=( 0, -6)  delta=24 N= 196  tipo=V4
+  Q2: (a,c)=(-4,  2)  delta= 8 N= 164  tipo=D4
+  Q3: (a,c)=( 0, -8)  delta=32 N= 144  tipo=V4
+  Q4: (a,c)=(-1,-10)  delta=41 N=  80  tipo=D4
+  Q5: (a,c)=(-2, -5)  delta=24 N= 145  tipo=D4
+  => los 5 son admisibles; ninguno es C4.
+Conclusion A: todo factor cuadratico plegado de Frobenius sobre F5
+esta entre los 129 pares; el unico estrato C4 realizable es
+(5,5),(-5,5), y esta realizado por H1,H2 del Paso 14.
+
+==============================================================================
+SECCION B - familia de octicas pares g(Y)=Y^4-sY^2+p
+==============================================================================
+g(Y)=f(Y^2), f(u)=u^2-su+p, Delta=s^2-4p no cuadrado, K_f=Q(sqrt(Delta))
+u_i=(s+-sqrt(Delta))/2, d_i=u_i-20, q=f(20)=p-20s+400
+ru = rango <[u1],[u2]> en K_f^x/cuadrados
+rv = rango <[d1],[d2]> mod (cuadrados * <u1,u2>)
+|Gal(g)|=2^(1+ru), |V|=2^rv, |Gal(P8)|=2^(1+ru+rv)
+
+barrido |s|<=12, |p|<=25: 792 pares validos
+
+       estrato ru rv |Gal(g)|  |V| |Gal(P8)|  cuenta          rep    t=(t1,tq)
+            C4  1  0        4    1         4       1     (-10, 5) (True, True)
+            C2  0  2        2    4         8      10       (3, 1) (False, False)
+            D4  2  0        8    1         8       6     (-12, 8) (True, True)
+            V4  1  1        4    2         8       2     (11, 16) (False, True)
+            C4  1  2        4    4        16      11    (-12, 18) (False, False)
+            D4  2  1        8    2        16      24   (-12, -15) (False, True)
+            V4  1  2        4    4        16      42     (-12, 1) (False, False)
+            D4  2  2        8    4        32     696   (-12, -25) (False, False)
+
+Ley de los colapsos:
+  ru=0: u1,u2 cuadrados en K_f (Gal(g)=C2)
+  ru=1: p cuadrado en K_f; V4 si [p]=1 en Q^x/Q^x2, C4 si [p]=[Delta]
+  ru=2: p no cuadrado en K_f (Gal(g)=D4)
+  rv=2: q no en <[p],[Delta]>; rv=1: q en el subgrupo y d1 no en H;
+  rv=0: d1 en H (y q en H). Criterio t_q con 0 discrepancias en 792.
+
+Miembro conocido del Paso 14:
+  (s,p)=(23,107): Delta=101 ru=2 rv=2 tipo=D4 |V|=4 |Gal(P8)|=32
+  => (23,107) cae en el estrato generico D4/rv=2 de orden 32.
+
+==============================================================================
+SECCION C - modelo exacto de Gal(P8) y validacion Chebotarev
+==============================================================================
+L=K_f(sqrt(u1),sqrt(u2),sqrt(d1),sqrt(d2)) = K_f(sqrt(beta_k))
+con m=largo de base independiente; |Gal(L/Q)|=2^(1+m)
+
+estrato  ('C2', 2) rep=(3,1) m=2 |Gal|=8
+  pred: {'1^8': 0.125, '2^2*1^4': 0.25, '2^4': 0.375, '4^2': 0.25}
+  obs : {'1^8': 0.1098, '2^2*1^4': 0.2622, '2^4': 0.3476, '4^2': 0.2805} (n=164, chi2=1.34)
+estrato  ('C4', 0) rep=(-10,5) m=1 |Gal|=4
+  pred: {'1^8': 0.25, '2^4': 0.25, '4^2': 0.5}
+  obs : {'1^8': 0.2364, '2^4': 0.2303, '4^2': 0.5333} (n=165, chi2=0.75)
+estrato  ('C4', 2) rep=(-12,18) m=3 |Gal|=16
+  pred: {'1^8': 0.0625, '2^2*1^4': 0.125, '2^4': 0.3125, '4^2': 0.5}
+  obs : {'1^8': 0.0675, '2^2*1^4': 0.1411, '2^4': 0.2699, '4^2': 0.5215} (n=163, chi2=1.50)
+estrato  ('D4', 0) rep=(-12,8) m=2 |Gal|=8
+  pred: {'1^8': 0.125, '2^4': 0.625, '4^2': 0.25}
+  obs : {'1^8': 0.0854, '2^4': 0.6463, '4^2': 0.2683} (n=164, chi2=2.40)
+estrato  ('D4', 1) rep=(-12,-15) m=3 |Gal|=16
+  pred: {'1^8': 0.0625, '2^2*1^4': 0.125, '2^4': 0.5625, '4^2': 0.25}
+  obs : {'1^8': 0.0549, '2^2*1^4': 0.1463, '2^4': 0.5366, '4^2': 0.2622} (n=164, chi2=1.04)
+estrato  ('D4', 2) rep=(23,107) m=4 |Gal|=32
+  pred: {'1^8': 0.0312, '2^2*1^4': 0.1875, '2^4': 0.4062, '4^2': 0.375}
+  obs : {'1^8': 0.0184, '2^2*1^4': 0.1963, '2^4': 0.3558, '4^2': 0.4294} (n=163, chi2=3.24)
+estrato  ('V4', 1) rep=(11,16) m=2 |Gal|=8
+  pred: {'1^8': 0.125, '2^4': 0.875}
+  obs : {'1^8': 0.1166, '2^4': 0.8834} (n=163, chi2=0.11)
+estrato  ('V4', 2) rep=(-12,1) m=3 |Gal|=16
+  pred: {'1^8': 0.0625, '2^2*1^4': 0.125, '2^4': 0.5625, '4^2': 0.25}
+  obs : {'1^8': 0.0427, '2^2*1^4': 0.1159, '2^4': 0.5671, '4^2': 0.2744} (n=164, chi2=1.54)
+
+Colision de soporte:
+  C4/rv=0 y D4/rv=0 comparten soporte {1^8, 2^4, 4^2}:
+  C4/rv=0: frec {1^8:1/4, 2^4:1/4, 4^2:1/2}, orden 4
+  D4/rv=0: frec {1^8:1/8, 2^4:5/8, 4^2:1/4}, orden 8
+  => el soporte no separa; la frecuencia y el orden si.
+
+Cociclo de signos en (-12,8) [D4, rv=0]:
+  d1 en H con (u1^a u2^b): [(0, 1)]
+  d2 en H con (u1^a u2^b): [(1, 0)]
+  => d1~u2 y d2~u1 (bits 10 y 01): la transposicion 1^2*2 de Gal(g)
+  levanta como 2^4 en P8, no como 1^4*2^2 del modelo partido.
+
+==============================================================================
+RESUMEN PASO 15
+==============================================================================
+1. Weil d=2 exhaustivo: 129 pares admisibles; solo (5,5),(-5,5)
+   son C4 (ambos irreducibles mod 2); H1/H2 agotan el estrato.
+   Los cinco cuarticos Q1..Q5 del corpus estan en el censo.
+2. Familia de octicas pares: 8 estratos en 792 pares;
+   |Gal(g)|=2^(1+ru), |V|=2^rv, |Gal(P8)|=2^(1+ru+rv).
+   El tipo C4/V4/D4 se separa por ru y [p]; C2 es ru=0.
+3. t_q=[q in H] <=> [q] en <[p],[Delta]> en Q^x/Q^x2 (0 fallos).
+4. Modelo exacto de L da Chebotarev validado en los 8 representantes.
+   C4/rv=0 y D4/rv=0 comparten soporte {1^8,2^4,4^2}: frecuencia
+   y orden los separan.
+5. El cociclo de signos (d1~u2, d2~u1) en (-12,8) explica que
+   la transposicion de Gal(g) de 1^2*2 suba como 2^4 y no 1^4*2^2.
+
+PASO 15 COMPLETO.

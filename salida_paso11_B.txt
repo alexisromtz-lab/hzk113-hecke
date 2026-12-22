@@ -1,0 +1,37 @@
+==============================================================================
+SECCION B — censo C4 en el espacio de cuarticos (Pell)
+==============================================================================
+ventana a,c in [-200,200]: 18 casos C4 certificados
+clases: {5: 12, 41: 2, 29: 4}
+  divisibles por 5: 12
+  coprimas con 5: 6
+ejemplos:
+   {'a': -35, 'c': 155, 'delta': 605, 'N': 6125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': -30, 'c': 184, 'delta': 164, 'N': 23616, 'clase': 41, 'cert': 'mod:7'}
+   {'a': -20, 'c': 80, 'delta': 80, 'N': 2000, 'clase': 5, 'cert': 'mod:3'}
+   {'a': -15, 'c': -125, 'delta': 725, 'N': 6525, 'clase': 29, 'cert': 'mod:2'}
+   {'a': -15, 'c': -95, 'delta': 605, 'N': 1125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': -15, 'c': 49, 'delta': 29, 'N': 261, 'clase': 29, 'cert': 'mod:2'}
+   {'a': -15, 'c': 55, 'delta': 5, 'N': 1125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': -5, 'c': -145, 'delta': 605, 'N': 15125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': -5, 'c': 5, 'delta': 5, 'N': 125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 5, 'c': -145, 'delta': 605, 'N': 15125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 5, 'c': 5, 'delta': 5, 'N': 125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 15, 'c': -125, 'delta': 725, 'N': 6525, 'clase': 29, 'cert': 'mod:2'}
+   {'a': 15, 'c': -95, 'delta': 605, 'N': 1125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 15, 'c': 49, 'delta': 29, 'N': 261, 'clase': 29, 'cert': 'mod:2'}
+   {'a': 15, 'c': 55, 'delta': 5, 'N': 1125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 20, 'c': 80, 'delta': 80, 'N': 2000, 'clase': 5, 'cert': 'mod:3'}
+   {'a': 30, 'c': 184, 'delta': 164, 'N': 23616, 'clase': 41, 'cert': 'mod:7'}
+   {'a': 35, 'c': 155, 'delta': 605, 'N': 6125, 'clase': 5, 'cert': 'mod:2'}
+
+Rama minimal s=5 (N=25*delta):
+   {'a': -20, 'c': 80, 'delta': 80, 'N': 2000, 'clase': 5, 'cert': 'mod:3'}
+   {'a': -5, 'c': -145, 'delta': 605, 'N': 15125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': -5, 'c': 5, 'delta': 5, 'N': 125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 5, 'c': -145, 'delta': 605, 'N': 15125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 5, 'c': 5, 'delta': 5, 'N': 125, 'clase': 5, 'cert': 'mod:2'}
+   {'a': 20, 'c': 80, 'delta': 80, 'N': 2000, 'clase': 5, 'cert': 'mod:3'}
+
+Lectura: la rama con [N]=5 es la solucion minima de una ecuacion de Pell;
+el estrato C4 no esta confinado a 5: aparecen clases coprimas (29, 41, ...).

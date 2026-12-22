@@ -1,0 +1,60 @@
+==============================================================================
+SECCION A - testigo (-12,8), ell=5
+==============================================================================
+s=-12, p=8, ell=5, Delta=112, q=f(20)=648
+q/p = 81 = 9^2  (rama q/p cuadrado)
+tq=True, t1=True, ru=2, rv=0, tipo=D4, orden Gal(P8)=8
+rel(d1)=((0, 1),), rel(d2)=((1, 0),), rel(q)=((1, 1),)
+=> cociclo cruzado puro: d1~u2, d2~u1, q~u1u2 (p).
+
+==============================================================================
+SECCION B - H_COCICLO_QP en 11 primos x 2852 = 31372 casos
+==============================================================================
+Totales por rama:
+  {'valid': 31372, 'none': 30505, 'q_sq': 426, 'q/p_sq': 441, 'rv0': 123}
+
+Rama q no cuadrado, q/p cuadrado (441 casos):
+  tipo=C4 t1=False rel=(): 8
+  tipo=C4 t1=True rel=((0, 1), (1, 0)): 2
+  tipo=D4 t1=False rel=(): 351
+  tipo=D4 t1=True rel=((0, 1),): 36
+  tipo=D4 t1=True rel=((1, 0),): 44
+
+Rama q cuadrado (426 casos):
+  tipo=C2 ru=0 rv=1 t1=False rel=(): 10
+  tipo=C4 ru=1 rv=1 t1=False rel=(): 3
+  tipo=D4 ru=2 rv=0 t1=True rel=((1, 1),): 37
+  tipo=D4 ru=2 rv=1 t1=False rel=(): 323
+  tipo=V4 ru=1 rv=0 t1=True rel=((0, 1), (1, 0)): 4
+  tipo=V4 ru=1 rv=1 t1=False rel=(): 49
+
+Fallos de orientacion, simetria o pertenencia: 0
+Separacion diagonal/cruzada por r_beta modulo <[Delta]>: 0 fallos.
+Simetria rel(d2)=swap(rel(d1)): 0 fallos.
+
+==============================================================================
+SECCION C - dicotomia de geometrias y proyeccion
+==============================================================================
+rv=0: 123 casos = 82 en rama q/p_sq + 41 en rama q_sq.
+Relaciones no triviales en H=<u1,u2> (D4, u1,u2 independientes):
+  (1,0) diagonal d1~u1     : 44  (rama q/p_sq)
+  (0,1) cruzada  d1~u2     : 36  (rama q/p_sq; testigo (-12,8))
+  (1,1) central  d1~p=u1u2 : 37  (rama q_sq)
+Cuando ru=1 (u1~u2, p cuadrado en K), ambas relaciones coinciden:
+  V4 rv0 (p cuadrado racional): 4  en rama q_sq)
+  C4 rv0 (p~Delta): 2  en rama q/p_sq)
+
+Lectura de familia:
+  * Las dos ramas de residuos corresponden a dos geometrias de cociclo:
+    q/p cuadrado -> caracteres distinguidos u1 vs u2 (diagonal/cruzado);
+    q cuadrado   -> caracter central p=u1u2 (d1~p).
+  * No hay obstruccion de cociclo fuera del diccionario de dos puntos:
+    el misma residuo r_beta decide la orientacion modulo <[Delta]>.
+  * En grado d>=3 las relaciones forman un subespacio de F_2^d;
+    las tres geometrias de d=2 son las tres direcciones no nulas.
+  * Estratificacion: esqueleto generico de 4 estratos rv=2 +
+    colisiones en las cuadricas q=c^2, q/p=c^2 y p=c^2.
+  * Siguiente frente natural (Paso 19): d=2 con ell=3,7 y ley de
+    dos caracteres general; despues d>=3 con obstruccion en H^1.
+
+PASO 18 COMPLETO.

@@ -1,0 +1,36 @@
+=== H_ZK_112 / Genero 17 diagonal en p=7: prediccion por caracteres ===
+puntos de ramificacion (u_i=0): [('u0', 1), ('u1', 0), ('u2', 'inf'), ('u3', 6), ('u4', 5), ('u5', 2)]
+=> B = {0,1,2,5,6,inf} (6 puntos distintos en p=7; en p=5 colisionan)
+S=(0, 1, 2, 3) (u indices): |E_S(F_7)|=8, traza=0
+S=(0, 1, 2, 4) (u indices): |E_S(F_7)|=4, traza=4
+S=(0, 1, 2, 5) (u indices): |E_S(F_7)|=8, traza=0
+S=(0, 1, 3, 4) (u indices): |E_S(F_7)|=8, traza=0
+S=(0, 1, 3, 5) (u indices): |E_S(F_7)|=8, traza=0
+S=(0, 1, 4, 5) (u indices): |E_S(F_7)|=4, traza=4
+S=(0, 2, 3, 4) (u indices): |E_S(F_7)|=12, traza=-4
+S=(0, 2, 3, 5) (u indices): |E_S(F_7)|=4, traza=4
+S=(0, 2, 4, 5) (u indices): |E_S(F_7)|=8, traza=0
+S=(0, 3, 4, 5) (u indices): |E_S(F_7)|=8, traza=0
+S=(1, 2, 3, 4) (u indices): |E_S(F_7)|=8, traza=0
+S=(1, 2, 3, 5) (u indices): |E_S(F_7)|=4, traza=4
+S=(1, 2, 4, 5) (u indices): |E_S(F_7)|=8, traza=0
+S=(1, 3, 4, 5) (u indices): |E_S(F_7)|=12, traza=-4
+S=(2, 3, 4, 5) (u indices): |E_S(F_7)|=8, traza=0
+traces 15 elliptic = [0, 4, 0, 0, 0, 4, -4, 4, 0, 0, 0, 4, 0, -4, 0]
+multiplicity of elliptic traces: {0: 9, 4: 4, -4: 2}
+H6: N_1(F_7) = 8 ; N_2(F_49) = 46
+S_1(H6) = 0 ; S_2(H6) = 4 ; e_2 = -2
+P_H6(T) = [1, 0, -2, 0, 49]
+ecuacion funcional de P_H6: OK
+RH H6: A_sf grado= 1 raices reales= 1 en [0,28]= 1
+P_H6 se factoriza completamente en F_7; trazas elipticas = [-4, 4]
+traces totales (15 elipticas + 2 de H6): [0, 4, 0, 0, 0, 4, -4, 4, 0, 0, 0, 4, 0, -4, 0, -4, 4]
+multiplicidades totales de trazas: {0: 9, 4: 5, -4: 3}
+P_1(T) = (1+7T^2)^9 (1-4T+7T^2)^5 (1+4T+7T^2)^3
+P_1(T) grado 34 coefs asc:
+[1, -8, 87, -512, 3304, -15552, 76792, -307712, 1285548, -4591328, 17074708, -55770624, 188959288, -569764160, 1776144552, -4965191168, 14341513942, -37322027568, 100390597594, -243294367232, 609217581336, -1368003748160, 3175838753416, -6561358142976, 14061756250444, -26468092245728, 51876498771636, -86921023820288, 151842875248456, -215259698549952, 320121290384728, -347250213298688, 413037851365041, -265863444556808, 232630513987207]
+ecuacion funcional P_1(T)=7^17 T^34 P_1(1/(7T)): OK
+=> 17 factores cuadraticos (Jacobiano totalmente escindido en elipticas sobre F_7)
+Conteo directo P^5(F_7): |C(F_7)| = 0 ; singulares F_7 = 0
+N_1 predicho por los factores = 7+1-sum(trazas+traza_H6) = 0
+=> coincidencia exacta N_1 y lisitud en F_7; prediccion de grado 34 sellada
