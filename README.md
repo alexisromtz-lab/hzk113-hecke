@@ -1,4 +1,4 @@
-# hzk113-hecke — `H_HECKE_M v3.1`
+# hzk113-hecke — `H_HECKE_M v3.1` (release `3.1.1`)
 
 Álgebra centralizadora de Hecke, cociclos de Kummer y certificados exactos
 para la línea `HZK_112 / HZK_113 / HZK_114`. **Python puro en los
@@ -87,13 +87,14 @@ raíz y los comandos se ejecutan tal como aparecen arriba.
 
 ## Cita y depósito
 
-- `CITATION.cff` describe la versión `3.1.0` con el DOI de versión
-  **10.5281/zenodo.25543091**.
+- `CITATION.cff` describe la versión `3.1.1` con el DOI de versión
+  **10.5281/zenodo.25543228**.
 - El DOI de concepto (blanco de atribución) es
   **10.5281/zenodo.25538170**.
-- Registro Zenodo vigente: `25543091` (versión `v3.1.0`; registro anterior
-  `25538171` para `v3.0.0`). El detalle está en `DEPOSITO_ZENODO.md` y
-  `.zenodo.json`.
+- Registro Zenodo vigente: `25543228` (`v3.1.1`, paquete limpio). Registros
+  anteriores: `25543091` (`v3.1.0`; su depósito Zenodo heredó archivos del
+  borrador anterior) y `25538171` (`v3.0.0`). El detalle está en
+  `DEPOSITO_ZENODO.md`, `ADENDA_v3.1.1.md` y `.zenodo.json`.
 
 ## Procedencia
 

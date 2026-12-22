@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "H_HECKE_M v3.1: centralizer algebra, Kummer cocycles and exact certificates for HZK_113"
+title: "H_HECKE_M v3.1.1: centralizer algebra, Kummer cocycles and exact certificates for HZK_113"
 abstract: >-
   The HZK_113 line is recast via the Hecke centralizer algebra
   End_{F2[G]}(F2[X]) and the Kummer exact sequence. For irreducible f of
@@ -38,17 +38,20 @@ keywords:
   - number fields
   - elliptic curve descent
   - modular sieve
-version: 3.1.0
+version: 3.1.1
 date-released: "2026-12-22"
-doi: "10.5281/zenodo.25543091"
+doi: "10.5281/zenodo.25543228"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25538170"
     description: >-
       Concept DOI of this software: it always resolves to the most recent
-      deposited version, while the `doi` above names v3.1.0 itself.
+      deposited version, while the `doi` above names v3.1.1 itself.
+  - type: doi
+    value: "10.5281/zenodo.25543091"
+    description: "Version DOI for v3.1.0 (deposit superseded by v3.1.1 for clean file set)."
   - type: doi
     value: "10.5281/zenodo.25538171"
     description: "Version DOI for the previous release v3.0.0."
   - type: url
-    value: "https://github.com/alexisromtz-lab/hzk113-hecke/releases/tag/v3.1.0"
+    value: "https://github.com/alexisromtz-lab/hzk113-hecke/releases/tag/v3.1.1"
