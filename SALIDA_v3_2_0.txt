@@ -1,0 +1,16 @@
+OK: E'' real quotient model, full rational 2-torsion, j=8000
+OK: E''(F)_tors has order 8, Z/4 x Z/2 (P4 order 4, 2P4=(0,0))
+OK: E'' Selmer over F: |E''/phi_hat(E''hat)|=4, |E''hat/phi(E'')|=1 -> rank 0
+OK: wrong model is the twist by 1-sqrt2; corrected model has Z/4 x Z/2
+OK: E_A(F)[2]=Z/2 and dual has full rational 2-torsion
+OK: E_A Selmer over F: |E_A/phi_hat(E_Ahat)|=1, |E_Ahat/phi(E_A)|=4 -> rank 0
+OK: #E_A(F_7)=4 with sqrt2=4, hence torsion order divides 4
+OK: (0,0) is not 2-divisible in E_A(F); E_A(F)_tors=Z/2
+OK: C'(F) contains exactly the two preimages w=+-1,Y=0 of T=(0,0)
+OK: O in E_A(F) has no F-preimage on C'; hence C'(F)={(+-1,0)}
+OK: w=0 excluded: N(16-8sqrt2)=128 is not a rational square
+OK: identity U=w in F forces V=-x/(2dw) in F (no K-twist missing)
+OK: phi(R)=(4,8) is infinite order by Nagell-Lutz; Q=(0,0) not in phi(E(Q))
+OK: explicit point (2,2sqrt2) on E^{-1} maps to (4,8) in E'; rank_F E^{-1}=1
+
+ALL CHECKS PASSED: 14

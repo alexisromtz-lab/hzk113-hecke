@@ -1,6 +1,6 @@
 {
-  "title": "H_HECKE_M v3.1.1: centralizer algebra, Kummer cocycles and exact certificates for HZK_113",
-  "description": "<p>Recasting of the HZK_113 line via the Hecke centralizer algebra H_G = End_{F2[G]}(F2[X]) and the Kummer exact sequence. For irreducible f of degree d, roots u_i and d_i = u_i - 4l, the invariant tuple (G, r(G), ru, rv, rd, dim(D∩U), dim(D∩V), M on W=U+V+D, orbit in H_G, class in H^2(G,D∨)) is computed and certified for eight cases. A zero-dependency pure-Python operator (stdlib only, no floats, no network, no clock) verifies explicit square roots in number fields and prime-modulus witnesses for non-squares, reproducing RECIBO_H_HECKE_M.json.</p><p>Certified cases include: S3 cruzada (D∩U=0, W=U⊕D, rank 3 inclusion D→W); C3 diagonal (M=[1,2,3]); the first non-split cocycle for C4 at l=1/2 (Gal(g_d/Q)=C8, nonzero class in H^2(C4,F2)); fourth-orbit witnesses J3-I3 for S3 and I+sigma for C3; V4 mixed case at l=1/4 with M living in W; and S3 with negative discriminant (P=R(T)R(-T)). The d=4 diagonal frontier reduces to the norm elliptic curve E: Y^2=(X-32)(X^2-512), with R=(16,64), T=(32,0); v3.0 certified n=0..10 exactly.</p><p>Version 3.1 adds: rank(E(Q))=1 and torsion Z/2 via an explicit 2-isogeny descent; identification of the sign window with the identity real component E(R) (odd n outside, even n inside; torsion translation reduces to x→±x and the trivial l=0 diagonal); and a 32-prime modular residue-class sieve with a pure-Python verifier covering every even n up to 1,000,000. The statement for n>1,000,000, the full odd-prime saturation of R, and the general square cover are explicitly left open. No sealed v3.0 file is modified.</p><p>Version 3.1.1 is a packaging correction: the Zenodo record carries only hzk113-hecke-v3.1.1.tar.gz and SHA256SUMS_ASSETS.txt, while the scientific content is identical to v3.1.0 (the v3.1.0 Zenodo draft had inherited prior-version files).</p><p>Code: GPL-3.0-only (LICENSE). Documentation, theorem, receipts and manifests: CC BY 4.0 (LICENSE-DOCS.md, LICENSE-CC-BY-4.0.txt).</p>",
+  "title": "H_HECKE_M v3.2.0: genus-2 cover, exact rank-zero quotient E_A and closure of C'(F)",
+  "description": "<p>Addendum to hzk113-hecke v3.1.1. Corrects the real quotient E'' of C_F^desc over F=Q(sqrt(2)) (twist by 1-sqrt2) and proves rank_F E''=0 with torsion Z/4 x Z/2 by exact 2-isogeny descent. Proves that E_A (j=56032+38944 sqrt2) is not 2-isogenous to E/E', certifies rank_F E_A=0 by 2-isogeny descent over F (Selmer product 4), and proves E_A(F)=Z/2 via #E_A(F_7)=4 (sqrt2=4) and non-2-divisibility of (0,0). Pulls back torsion to C' and obtains C'(F)={(1,0),(-1,0)} over Q=O in E'(F). Checks U=w in F => V=-x/(2dw) in F and the degenerate cases, closing the tower as n=0 under the v3.1.1 equivalence.</p><p>Reproducible pure-Python checker (stdlib, exact Fraction) prints ALL CHECKS PASSED: 14. Non-CM of P is supported by Frobenius traces (24/536 vs 278/536 on E) but formally open; odd saturation of R is open; the twist-cube falsifier for P is staged for v3.3.0.</p><p>Code: GPL-3.0-only. Documentation and manifests: CC BY 4.0.</p>",
   "creators": [
     {
       "name": "Roman, Alexis",
@@ -10,26 +10,31 @@
   "upload_type": "software",
   "license": "gpl-3.0-only",
   "access_right": "open",
-  "version": "3.1.1",
+  "version": "3.2.0",
+  "publication_date": "2026-12-28",
   "language": "spa",
   "keywords": [
-    "Galois cohomology",
-    "Kummer extensions",
-    "Hecke algebra",
-    "centralizer algebra",
+    "elliptic curves",
+    "2-isogeny descent",
+    "quadratic field Q(sqrt(2))",
+    "genus-2 cover",
+    "torsion pullback",
     "exact arithmetic",
-    "reproducible certificates",
-    "number fields",
-    "elliptic curve descent",
-    "modular sieve"
+    "reproducible certificates"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/alexisromtz-lab/hzk113-hecke/releases/tag/v3.1.1",
+      "identifier": "10.5281/zenodo.25543228",
+      "relation": "isNewVersionOf",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/alexisromtz-lab/hzk113-hecke/releases/tag/v3.2.0",
       "relation": "isSupplementTo",
       "resource_type": "software",
       "scheme": "url"
     }
   ],
-  "notes": "Código GPL-3.0-only; documentación, teorema, índice y recibos CC BY 4.0. Verificadores en Python puro (stdlib), sin floats/red/reloj. Frontera d=4 v3.1: rango 1 y torsión Z/2; ventana de signos = componente identidad; cribado modular de 32 primos verifica todos los n pares hasta 1_000_000; abierta en general (n>1_000_000, saturación impar completa y cubierta de cuadrado). DOI de versión v3.1.1 10.5281/zenodo.25543228; DOI de concepto 10.5281/zenodo.25538170; versión anterior v3.1.0 10.5281/zenodo.25543091 (depósito superseded); v3.0.0 10.5281/zenodo.25538171; registro Zenodo vigente 25543228."
+  "notes": "Nueva versión v3.2.0 (addendum de v3.1.1) de hzk113-hecke bajo el concepto 10.5281/zenodo.25538170. Versión previa v3.1.1: registro 25543228, DOI 10.5281/zenodo.25543228. Código GPL-3.0-only; documentación CC BY 4.0. Repositorio de la línea: https://github.com/alexisromtz-lab/hzk113-hecke (tag v3.2.0)."
 }
